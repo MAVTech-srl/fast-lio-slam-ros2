@@ -1,0 +1,417 @@
+[0.000000] (-) TimerEvent: {}
+[0.002303] (pcl_conversions) JobQueued: {'identifier': 'pcl_conversions', 'dependencies': OrderedDict()}
+[0.002528] (slam_tools) JobQueued: {'identifier': 'slam_tools', 'dependencies': OrderedDict()}
+[0.002600] (livox_ros_driver2) JobQueued: {'identifier': 'livox_ros_driver2', 'dependencies': OrderedDict([('pcl_conversions', '/workspaces/fast_lio_ros2/install/pcl_conversions')])}
+[0.002688] (pcl_ros) JobQueued: {'identifier': 'pcl_ros', 'dependencies': OrderedDict([('pcl_conversions', '/workspaces/fast_lio_ros2/install/pcl_conversions')])}
+[0.002818] (fast_lio) JobQueued: {'identifier': 'fast_lio', 'dependencies': OrderedDict([('pcl_conversions', '/workspaces/fast_lio_ros2/install/pcl_conversions'), ('livox_ros_driver2', '/workspaces/fast_lio_ros2/install/livox_ros_driver2'), ('pcl_ros', '/workspaces/fast_lio_ros2/install/pcl_ros')])}
+[0.002874] (perception_pcl) JobQueued: {'identifier': 'perception_pcl', 'dependencies': OrderedDict([('pcl_conversions', '/workspaces/fast_lio_ros2/install/pcl_conversions'), ('pcl_ros', '/workspaces/fast_lio_ros2/install/pcl_ros')])}
+[0.002918] (pcl_conversions) JobStarted: {'identifier': 'pcl_conversions'}
+[0.023010] (slam_tools) JobStarted: {'identifier': 'slam_tools'}
+[0.041637] (pcl_conversions) JobProgress: {'identifier': 'pcl_conversions', 'progress': 'cmake'}
+[0.042285] (pcl_conversions) Command: {'cmd': ['/usr/local/bin/cmake', '/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions', '-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_conversions'], 'cwd': '/workspaces/fast_lio_ros2/build/pcl_conversions', 'env': OrderedDict([('TWINE_PASSWORD', 'NvidiaJetson24'), ('OPENBLAS_CORETYPE', 'ARMV8'), ('PYTHONFAULTHANDLER', '1'), ('CUDACXX', '/usr/local/cuda/bin/nvcc'), ('PYTHONIOENCODING', 'utf-8'), ('PIP_ROOT_USER_ACTION', 'ignore'), ('LANGUAGE', 'en_US:en'), ('PIP_TRUSTED_HOST', 'jetson.webredirect.org'), ('PIP_DEFAULT_TIMEOUT', '100'), ('PYTHONHASHSEED', 'random'), ('HOSTNAME', 'orin-agx'), ('GIT_ASKPASS', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/extensions/git/dist/askpass.sh'), ('TWINE_REPOSITORY_URL', 'http://jao-51/jp6/cu126'), ('TAR_INDEX_URL', 'http://jetson.webredirect.org:8000/jp6/cu126'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64:'), ('BROWSER', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/bin/helpers/browser.sh'), ('HOME', '/home/rosdev'), ('OLDPWD', '/workspaces/fast_lio_ros2/src/livox_ros_driver2'), ('CMAKE_CUDA_COMPILER', '/usr/local/cuda/bin/nvcc'), ('TERM_PROGRAM_VERSION', '1.100.1'), ('TORCH_NVCC_FLAGS', '-Xfatbin -compress-all'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-9f39038e-e162-4243-be3b-839e01711d3d.sock'), ('PYTHONUNBUFFERED', '1'), ('ROS_PYTHON_VERSION', '3'), ('CUDA_TOOLKIT_ROOT_DIR', '/usr/local/cuda'), ('CUDA_NVCC_EXECUTABLE', '/usr/local/cuda/bin/nvcc'), ('CUDNN_LIB_PATH', '/usr/lib/aarch64-linux-gnu'), ('VSCODE_GIT_ASKPASS_MAIN', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/node'), ('CUDAARCHS', '87'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('PIP_CACHE_PURGE', 'true'), ('COLCON_PREFIX_PATH', '/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-800c7398-6bfc-4d78-b7c1-e8f737d180a8.sock'), ('SCP_UPLOAD_PASS', 'nvidia'), ('PIP_DISABLE_PIP_VERSION_CHECK', 'on'), ('CUDA_ARCHITECTURES', '87'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', 'ROS2'), ('PKG_CONFIG_PATH', '/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('TWINE_USERNAME', 'jp6'), ('PATH', '/opt/ros/humble/install/bin:/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/bin/remote-cli:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('PIP_INDEX_URL', 'http://jetson.webredirect.org/jp6/cu126'), ('PIP_NO_CACHE_DIR', 'off'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-800c7398-6bfc-4d78-b7c1-e8f737d180a8.sock","/home/rosdev/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':2'), ('SCP_UPLOAD_USER', 'nvidia'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-6fed36b229.sock'), ('ROS_ROOT', '/opt/ros/humble'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-800c7398-6bfc-4d78-b7c1-e8f737d180a8.sock'), ('ROS_DOMAIN_ID', '0'), ('SCP_UPLOAD_URL', 'jao-51:/dist/jp6/cu126'), ('AMENT_PREFIX_PATH', '/opt/ros/humble/install'), ('TWINE_NON_INTERACTIVE', '1'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PYTHON_VERSION', '3.10'), ('OPENCV_VERSION', '4.10.0'), ('NVCC_PATH', '/usr/local/cuda/bin/nvcc'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('OPENCV_URL', ''), ('PWD', '/workspaces/fast_lio_ros2/build/pcl_conversions'), ('LC_ALL', 'en_US.UTF-8'), ('CUDA_HOME', '/usr/local/cuda'), ('CUDNN_LIB_INCLUDE_PATH', '/usr/include'), ('PYTHONPATH', '/opt/ros/humble/install/local/lib/python3.10/dist-packages:/opt/ros/humble/install/lib/python3.10/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CUDA_BIN_PATH', '/usr/local/cuda/bin'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble/install')]), 'shell': False}
+[0.059514] (slam_tools) JobProgress: {'identifier': 'slam_tools', 'progress': 'cmake'}
+[0.060205] (slam_tools) Command: {'cmd': ['/usr/local/bin/cmake', '/workspaces/fast_lio_ros2/src/slam_tools', '-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/slam_tools'], 'cwd': '/workspaces/fast_lio_ros2/build/slam_tools', 'env': OrderedDict([('TWINE_PASSWORD', 'NvidiaJetson24'), ('OPENBLAS_CORETYPE', 'ARMV8'), ('PYTHONFAULTHANDLER', '1'), ('CUDACXX', '/usr/local/cuda/bin/nvcc'), ('PYTHONIOENCODING', 'utf-8'), ('PIP_ROOT_USER_ACTION', 'ignore'), ('LANGUAGE', 'en_US:en'), ('PIP_TRUSTED_HOST', 'jetson.webredirect.org'), ('PIP_DEFAULT_TIMEOUT', '100'), ('PYTHONHASHSEED', 'random'), ('HOSTNAME', 'orin-agx'), ('GIT_ASKPASS', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/extensions/git/dist/askpass.sh'), ('TWINE_REPOSITORY_URL', 'http://jao-51/jp6/cu126'), ('TAR_INDEX_URL', 'http://jetson.webredirect.org:8000/jp6/cu126'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64:'), ('BROWSER', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/bin/helpers/browser.sh'), ('HOME', '/home/rosdev'), ('OLDPWD', '/workspaces/fast_lio_ros2/src/livox_ros_driver2'), ('CMAKE_CUDA_COMPILER', '/usr/local/cuda/bin/nvcc'), ('TERM_PROGRAM_VERSION', '1.100.1'), ('TORCH_NVCC_FLAGS', '-Xfatbin -compress-all'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-9f39038e-e162-4243-be3b-839e01711d3d.sock'), ('PYTHONUNBUFFERED', '1'), ('ROS_PYTHON_VERSION', '3'), ('CUDA_TOOLKIT_ROOT_DIR', '/usr/local/cuda'), ('CUDA_NVCC_EXECUTABLE', '/usr/local/cuda/bin/nvcc'), ('CUDNN_LIB_PATH', '/usr/lib/aarch64-linux-gnu'), ('VSCODE_GIT_ASKPASS_MAIN', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/node'), ('CUDAARCHS', '87'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('PIP_CACHE_PURGE', 'true'), ('COLCON_PREFIX_PATH', '/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-800c7398-6bfc-4d78-b7c1-e8f737d180a8.sock'), ('SCP_UPLOAD_PASS', 'nvidia'), ('PIP_DISABLE_PIP_VERSION_CHECK', 'on'), ('CUDA_ARCHITECTURES', '87'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', 'ROS2'), ('PKG_CONFIG_PATH', '/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('TWINE_USERNAME', 'jp6'), ('PATH', '/opt/ros/humble/install/bin:/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/bin/remote-cli:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('PIP_INDEX_URL', 'http://jetson.webredirect.org/jp6/cu126'), ('PIP_NO_CACHE_DIR', 'off'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-800c7398-6bfc-4d78-b7c1-e8f737d180a8.sock","/home/rosdev/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':2'), ('SCP_UPLOAD_USER', 'nvidia'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-6fed36b229.sock'), ('ROS_ROOT', '/opt/ros/humble'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-800c7398-6bfc-4d78-b7c1-e8f737d180a8.sock'), ('ROS_DOMAIN_ID', '0'), ('SCP_UPLOAD_URL', 'jao-51:/dist/jp6/cu126'), ('AMENT_PREFIX_PATH', '/opt/ros/humble/install'), ('TWINE_NON_INTERACTIVE', '1'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PYTHON_VERSION', '3.10'), ('OPENCV_VERSION', '4.10.0'), ('NVCC_PATH', '/usr/local/cuda/bin/nvcc'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('OPENCV_URL', ''), ('PWD', '/workspaces/fast_lio_ros2/build/slam_tools'), ('LC_ALL', 'en_US.UTF-8'), ('CUDA_HOME', '/usr/local/cuda'), ('CUDNN_LIB_INCLUDE_PATH', '/usr/include'), ('PYTHONPATH', '/opt/ros/humble/install/local/lib/python3.10/dist-packages:/opt/ros/humble/install/lib/python3.10/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CUDA_BIN_PATH', '/usr/local/cuda/bin'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble/install')]), 'shell': False}
+[0.099370] (-) TimerEvent: {}
+[0.200012] (-) TimerEvent: {}
+[0.269393] (pcl_conversions) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.270313] (slam_tools) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.300241] (-) TimerEvent: {}
+[0.391256] (pcl_conversions) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.400427] (-) TimerEvent: {}
+[0.414548] (pcl_conversions) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.422818] (slam_tools) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.448063] (slam_tools) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.501154] (-) TimerEvent: {}
+[0.532485] (pcl_conversions) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.555459] (pcl_conversions) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.556285] (pcl_conversions) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.556508] (pcl_conversions) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.558806] (slam_tools) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.564308] (pcl_conversions) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.584740] (slam_tools) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.585318] (slam_tools) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.586561] (slam_tools) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.596128] (slam_tools) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.601412] (-) TimerEvent: {}
+[0.702068] (-) TimerEvent: {}
+[0.705236] (pcl_conversions) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.723636] (slam_tools) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.731608] (pcl_conversions) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.731944] (pcl_conversions) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.732209] (pcl_conversions) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.737103] (pcl_conversions) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.10 (/opt/ros/humble/install/share/ament_cmake/cmake)\n'}
+[0.749039] (slam_tools) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.749612] (slam_tools) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.750943] (slam_tools) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.757087] (slam_tools) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.10 (/opt/ros/humble/install/share/ament_cmake/cmake)\n'}
+[0.802239] (-) TimerEvent: {}
+[0.902847] (-) TimerEvent: {}
+[1.003477] (-) TimerEvent: {}
+[1.008241] (pcl_conversions) StdoutLine: {'line': b'-- Found Python3: /usr/local/bin/python3 (found version "3.10.12") found components: Interpreter\n'}
+[1.026186] (slam_tools) StdoutLine: {'line': b'-- Found Python3: /usr/local/bin/python3 (found version "3.10.12") found components: Interpreter\n'}
+[1.103622] (-) TimerEvent: {}
+[1.168491] (pcl_conversions) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:14 (find_package):\n'}
+[1.169206] (pcl_conversions) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.169471] (pcl_conversions) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.169667] (pcl_conversions) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.169853] (pcl_conversions) StderrLine: {'line': b'\n'}
+[1.170017] (pcl_conversions) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.170352] (pcl_conversions) StderrLine: {'line': b'\x1b[0m\n'}
+[1.185519] (pcl_conversions) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")\n'}
+[1.193189] (slam_tools) StdoutLine: {'line': b'-- Found rclcpp: 16.0.10 (/opt/ros/humble/install/share/rclcpp/cmake)\n'}
+[1.201809] (pcl_conversions) StdoutLine: {'line': b'-- Found message_filters: 4.3.5 (/opt/ros/humble/install/share/message_filters/cmake)\n'}
+[1.203681] (-) TimerEvent: {}
+[1.264194] (slam_tools) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_c/cmake)\n'}
+[1.273217] (slam_tools) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/install/share/rosidl_adapter/cmake)\n'}
+[1.281481] (pcl_conversions) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_c/cmake)\n'}
+[1.288580] (slam_tools) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_cpp/cmake)\n'}
+[1.289685] (pcl_conversions) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/install/share/rosidl_adapter/cmake)\n'}
+[1.303870] (-) TimerEvent: {}
+[1.304611] (pcl_conversions) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_cpp/cmake)\n'}
+[1.311980] (slam_tools) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.328535] (pcl_conversions) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.343779] (slam_tools) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.361456] (pcl_conversions) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.404043] (-) TimerEvent: {}
+[1.425356] (slam_tools) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/install/share/rmw_implementation_cmake/cmake)\n'}
+[1.429343] (slam_tools) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/install/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.442776] (pcl_conversions) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/install/share/rmw_implementation_cmake/cmake)\n'}
+[1.446632] (pcl_conversions) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/install/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.504202] (-) TimerEvent: {}
+[1.583065] (slam_tools) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")\n'}
+[1.598719] (pcl_conversions) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")\n'}
+[1.604328] (-) TimerEvent: {}
+[1.633467] (slam_tools) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/install/include\n'}
+[1.645977] (pcl_conversions) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/install/include\n'}
+[1.704509] (-) TimerEvent: {}
+[1.707689] (slam_tools) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.717672] (pcl_conversions) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.722238] (slam_tools) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.732552] (pcl_conversions) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.804682] (-) TimerEvent: {}
+[1.831067] (slam_tools) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.834787] (slam_tools) StdoutLine: {'line': b'-- Found Threads: TRUE\n'}
+[1.838680] (pcl_conversions) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.841710] (pcl_conversions) StdoutLine: {'line': b'-- Found Threads: TRUE\n'}
+[1.904860] (-) TimerEvent: {}
+[1.972017] (slam_tools) StdoutLine: {'line': b'-- Found sensor_msgs: 4.2.4 (/opt/ros/humble/install/share/sensor_msgs/cmake)\n'}
+[1.979877] (pcl_conversions) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):\n'}
+[1.980347] (pcl_conversions) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.980490] (pcl_conversions) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.980626] (pcl_conversions) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.980737] (pcl_conversions) StderrLine: {'line': b'\n'}
+[1.980844] (pcl_conversions) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.980948] (pcl_conversions) StderrLine: {'line': b'  /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)\n'}
+[1.981053] (pcl_conversions) StderrLine: {'line': b'  /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)\n'}
+[1.981162] (pcl_conversions) StderrLine: {'line': b'  CMakeLists.txt:17 (find_package)\n'}
+[1.981269] (pcl_conversions) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.981375] (pcl_conversions) StderrLine: {'line': b'\x1b[0m\n'}
+[2.005050] (-) TimerEvent: {}
+[2.034902] (slam_tools) StdoutLine: {'line': b'-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/install/share/pcl_conversions/cmake)\n'}
+[2.091207] (pcl_conversions) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[2.105202] (-) TimerEvent: {}
+[2.110457] (slam_tools) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):\n'}
+[2.110892] (slam_tools) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[2.111047] (slam_tools) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[2.111185] (slam_tools) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[2.111316] (slam_tools) StderrLine: {'line': b'\n'}
+[2.111441] (slam_tools) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[2.111571] (slam_tools) StderrLine: {'line': b'  /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)\n'}
+[2.111696] (slam_tools) StderrLine: {'line': b'  /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)\n'}
+[2.111823] (slam_tools) StderrLine: {'line': b'  /opt/ros/humble/install/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[2.111944] (slam_tools) StderrLine: {'line': b'  /opt/ros/humble/install/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[2.112069] (slam_tools) StderrLine: {'line': b'  CMakeLists.txt:12 (find_package)\n'}
+[2.112192] (slam_tools) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[2.112311] (slam_tools) StderrLine: {'line': b'\x1b[0m\n'}
+[2.113811] (pcl_conversions) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[2.140119] (slam_tools) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/local/share/pcl-1.14/Modules/FindFLANN.cmake:45 (find_package):\n'}
+[2.140621] (slam_tools) StderrLine: {'line': b'  Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT\n'}
+[2.140775] (slam_tools) StderrLine: {'line': b'  variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the\n'}
+[2.140938] (slam_tools) StderrLine: {'line': b'  cmake_policy command to set the policy and suppress this warning.\n'}
+[2.141068] (slam_tools) StderrLine: {'line': b'\n'}
+[2.141189] (slam_tools) StderrLine: {'line': b'  CMake variable FLANN_ROOT is set to:\n'}
+[2.141305] (slam_tools) StderrLine: {'line': b'\n'}
+[2.141423] (slam_tools) StderrLine: {'line': b'    /usr\n'}
+[2.141535] (slam_tools) StderrLine: {'line': b'\n'}
+[2.141651] (slam_tools) StderrLine: {'line': b'  For compatibility, find_package is ignoring the variable, but code in a\n'}
+[2.141767] (slam_tools) StderrLine: {'line': b'  .cmake module might still use it.\n'}
+[2.141881] (slam_tools) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[2.141990] (slam_tools) StderrLine: {'line': b'  /usr/local/share/pcl-1.14/PCLConfig.cmake:258 (find_package)\n'}
+[2.142101] (slam_tools) StderrLine: {'line': b'  /usr/local/share/pcl-1.14/PCLConfig.cmake:303 (find_flann)\n'}
+[2.142244] (slam_tools) StderrLine: {'line': b'  /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)\n'}
+[2.142393] (slam_tools) StderrLine: {'line': b'  /opt/ros/humble/install/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[2.142520] (slam_tools) StderrLine: {'line': b'  /opt/ros/humble/install/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[2.142644] (slam_tools) StderrLine: {'line': b'  CMakeLists.txt:12 (find_package)\n'}
+[2.142756] (slam_tools) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[2.142865] (slam_tools) StderrLine: {'line': b'\x1b[0m\n'}
+[2.164783] (slam_tools) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[2.177737] (pcl_conversions) StdoutLine: {'line': b'-- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so\n'}
+[2.181453] (pcl_conversions) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.186068] (slam_tools) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[2.205373] (-) TimerEvent: {}
+[2.249173] (slam_tools) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/aarch64-linux-gnu/libflann_cpp.so\n'}
+[2.249731] (slam_tools) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)\n'}
+[2.275922] (pcl_conversions) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.281091] (pcl_conversions) StdoutLine: {'line': b'-- Could NOT find Pcap (missing: PCAP_LIBRARIES PCAP_INCLUDE_DIRS) \n'}
+[2.305551] (-) TimerEvent: {}
+[2.307720] (pcl_conversions) StdoutLine: {'line': b'-- Found ZLIB: /usr/lib/aarch64-linux-gnu/libz.so (found version "1.2.11")\n'}
+[2.338255] (pcl_conversions) StdoutLine: {'line': b'-- Found PNG: /usr/lib/aarch64-linux-gnu/libpng.so (found version "1.6.37")\n'}
+[2.405733] (-) TimerEvent: {}
+[2.506731] (-) TimerEvent: {}
+[2.607382] (-) TimerEvent: {}
+[2.654905] (slam_tools) StdoutLine: {'line': b'-- Found OpenMP_CXX: -fopenmp (found version "4.5")\n'}
+[2.655435] (slam_tools) StdoutLine: {'line': b'-- Found OpenMP: TRUE (found version "4.5") found components: CXX\n'}
+[2.707695] (-) TimerEvent: {}
+[2.759291] (slam_tools) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[2.779807] (slam_tools) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[2.808823] (-) TimerEvent: {}
+[2.833365] (slam_tools) StdoutLine: {'line': b'-- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so\n'}
+[2.835658] (slam_tools) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.908992] (-) TimerEvent: {}
+[2.926455] (slam_tools) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.931324] (slam_tools) StdoutLine: {'line': b'-- Could NOT find Pcap (missing: PCAP_LIBRARIES PCAP_INCLUDE_DIRS) \n'}
+[2.952972] (slam_tools) StdoutLine: {'line': b'-- Found ZLIB: /usr/lib/aarch64-linux-gnu/libz.so (found version "1.2.11")\n'}
+[2.979802] (slam_tools) StdoutLine: {'line': b'-- Found PNG: /usr/lib/aarch64-linux-gnu/libpng.so (found version "1.6.37")\n'}
+[3.009165] (-) TimerEvent: {}
+[3.109798] (-) TimerEvent: {}
+[3.210491] (-) TimerEvent: {}
+[3.311159] (-) TimerEvent: {}
+[3.411832] (-) TimerEvent: {}
+[3.512490] (-) TimerEvent: {}
+[3.613650] (-) TimerEvent: {}
+[3.714310] (-) TimerEvent: {}
+[3.815072] (-) TimerEvent: {}
+[3.915772] (-) TimerEvent: {}
+[4.016460] (-) TimerEvent: {}
+[4.117106] (-) TimerEvent: {}
+[4.217769] (-) TimerEvent: {}
+[4.318485] (-) TimerEvent: {}
+[4.327301] (pcl_conversions) StdoutLine: {'line': b'-- Found OpenMP_CXX: -fopenmp (found version "4.5")\n'}
+[4.328096] (pcl_conversions) StdoutLine: {'line': b'-- Found OpenMP: TRUE (found version "4.5") found components: CXX\n'}
+[4.331194] (pcl_conversions) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):\n'}
+[4.331526] (pcl_conversions) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[4.331649] (pcl_conversions) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[4.331763] (pcl_conversions) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[4.331866] (pcl_conversions) StderrLine: {'line': b'\n'}
+[4.331966] (pcl_conversions) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[4.332079] (pcl_conversions) StderrLine: {'line': b'  /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)\n'}
+[4.332189] (pcl_conversions) StderrLine: {'line': b'  /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)\n'}
+[4.332297] (pcl_conversions) StderrLine: {'line': b'  CMakeLists.txt:17 (find_package)\n'}
+[4.332394] (pcl_conversions) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[4.332489] (pcl_conversions) StderrLine: {'line': b'\x1b[0m\n'}
+[4.357224] (pcl_conversions) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/local/lib/libpcl_common.so\n'}
+[4.359910] (pcl_conversions) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/local/lib/libpcl_octree.so\n'}
+[4.360974] (pcl_conversions) StdoutLine: {'line': b'-- Found PCL_IO: /usr/local/lib/libpcl_io.so\n'}
+[4.364387] (pcl_conversions) StdoutLine: {'line': b'-- Found pcl_msgs: 1.0.0 (/opt/ros/humble/install/share/pcl_msgs/cmake)\n'}
+[4.418764] (-) TimerEvent: {}
+[4.473505] (pcl_conversions) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.10 (/opt/ros/humble/install/share/ament_cmake_gtest/cmake)\n'}
+[4.476805] (pcl_conversions) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/install/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[4.518906] (-) TimerEvent: {}
+[4.602621] (slam_tools) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):\n'}
+[4.603116] (slam_tools) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[4.603260] (slam_tools) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[4.603384] (slam_tools) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[4.603499] (slam_tools) StderrLine: {'line': b'\n'}
+[4.603611] (slam_tools) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[4.603724] (slam_tools) StderrLine: {'line': b'  /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)\n'}
+[4.603830] (slam_tools) StderrLine: {'line': b'  /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)\n'}
+[4.603941] (slam_tools) StderrLine: {'line': b'  /opt/ros/humble/install/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[4.604052] (slam_tools) StderrLine: {'line': b'  /opt/ros/humble/install/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[4.604185] (slam_tools) StderrLine: {'line': b'  CMakeLists.txt:12 (find_package)\n'}
+[4.604288] (slam_tools) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[4.604391] (slam_tools) StderrLine: {'line': b'\x1b[0m\n'}
+[4.612219] (pcl_conversions) StdoutLine: {'line': b'-- Configuring done (4.4s)\n'}
+[4.619092] (-) TimerEvent: {}
+[4.635793] (slam_tools) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[4.646971] (slam_tools) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[4.673351] (pcl_conversions) StderrLine: {'line': b'\x1b[33mCMake Warning:\n'}
+[4.673873] (pcl_conversions) StderrLine: {'line': b'  Manually-specified variables were not used by the project:\n'}
+[4.674384] (pcl_conversions) StderrLine: {'line': b'\n'}
+[4.674526] (pcl_conversions) StderrLine: {'line': b'    HUMBLE_ROS\n'}
+[4.675082] (pcl_conversions) StderrLine: {'line': b'    ROS_EDITION\n'}
+[4.675223] (pcl_conversions) StderrLine: {'line': b'\n'}
+[4.675339] (pcl_conversions) StderrLine: {'line': b'\x1b[0m\n'}
+[4.675448] (pcl_conversions) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[4.676452] (pcl_conversions) StdoutLine: {'line': b'-- Build files have been written to: /workspaces/fast_lio_ros2/build/pcl_conversions\n'}
+[4.719273] (-) TimerEvent: {}
+[4.755495] (pcl_conversions) CommandEnded: {'returncode': 0}
+[4.757113] (pcl_conversions) JobProgress: {'identifier': 'pcl_conversions', 'progress': 'build'}
+[4.759345] (pcl_conversions) Command: {'cmd': ['/usr/local/bin/cmake', '--build', '/workspaces/fast_lio_ros2/build/pcl_conversions', '--', '-j8', '-l8'], 'cwd': '/workspaces/fast_lio_ros2/build/pcl_conversions', 'env': OrderedDict([('TWINE_PASSWORD', 'NvidiaJetson24'), ('OPENBLAS_CORETYPE', 'ARMV8'), ('PYTHONFAULTHANDLER', '1'), ('CUDACXX', '/usr/local/cuda/bin/nvcc'), ('PYTHONIOENCODING', 'utf-8'), ('PIP_ROOT_USER_ACTION', 'ignore'), ('LANGUAGE', 'en_US:en'), ('PIP_TRUSTED_HOST', 'jetson.webredirect.org'), ('PIP_DEFAULT_TIMEOUT', '100'), ('PYTHONHASHSEED', 'random'), ('HOSTNAME', 'orin-agx'), ('GIT_ASKPASS', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/extensions/git/dist/askpass.sh'), ('TWINE_REPOSITORY_URL', 'http://jao-51/jp6/cu126'), ('TAR_INDEX_URL', 'http://jetson.webredirect.org:8000/jp6/cu126'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64:'), ('BROWSER', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/bin/helpers/browser.sh'), ('HOME', '/home/rosdev'), ('OLDPWD', '/workspaces/fast_lio_ros2/src/livox_ros_driver2'), ('CMAKE_CUDA_COMPILER', '/usr/local/cuda/bin/nvcc'), ('TERM_PROGRAM_VERSION', '1.100.1'), ('TORCH_NVCC_FLAGS', '-Xfatbin -compress-all'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-9f39038e-e162-4243-be3b-839e01711d3d.sock'), ('PYTHONUNBUFFERED', '1'), ('ROS_PYTHON_VERSION', '3'), ('CUDA_TOOLKIT_ROOT_DIR', '/usr/local/cuda'), ('CUDA_NVCC_EXECUTABLE', '/usr/local/cuda/bin/nvcc'), ('CUDNN_LIB_PATH', '/usr/lib/aarch64-linux-gnu'), ('VSCODE_GIT_ASKPASS_MAIN', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/node'), ('CUDAARCHS', '87'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('PIP_CACHE_PURGE', 'true'), ('COLCON_PREFIX_PATH', '/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-800c7398-6bfc-4d78-b7c1-e8f737d180a8.sock'), ('SCP_UPLOAD_PASS', 'nvidia'), ('PIP_DISABLE_PIP_VERSION_CHECK', 'on'), ('CUDA_ARCHITECTURES', '87'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', 'ROS2'), ('PKG_CONFIG_PATH', '/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('TWINE_USERNAME', 'jp6'), ('PATH', '/opt/ros/humble/install/bin:/vscode/vscode-server/bin/linux-arm64/91fa95bccb027ece6a968589bb1d662fa9c8e170/bin/remote-cli:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('PIP_INDEX_URL', 'http://jetson.webredirect.org/jp6/cu126'), ('PIP_NO_CACHE_DIR', 'off'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-800c7398-6bfc-4d78-b7c1-e8f737d180a8.sock","/home/rosdev/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':2'), ('SCP_UPLOAD_USER', 'nvidia'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-6fed36b229.sock'), ('ROS_ROOT', '/opt/ros/humble'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-800c7398-6bfc-4d78-b7c1-e8f737d180a8.sock'), ('ROS_DOMAIN_ID', '0'), ('SCP_UPLOAD_URL', 'jao-51:/dist/jp6/cu126'), ('AMENT_PREFIX_PATH', '/opt/ros/humble/install'), ('TWINE_NON_INTERACTIVE', '1'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PYTHON_VERSION', '3.10'), ('OPENCV_VERSION', '4.10.0'), ('NVCC_PATH', '/usr/local/cuda/bin/nvcc'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('OPENCV_URL', ''), ('PWD', '/workspaces/fast_lio_ros2/build/pcl_conversions'), ('LC_ALL', 'en_US.UTF-8'), ('CUDA_HOME', '/usr/local/cuda'), ('CUDNN_LIB_INCLUDE_PATH', '/usr/include'), ('PYTHONPATH', '/opt/ros/humble/install/local/lib/python3.10/dist-packages:/opt/ros/humble/install/lib/python3.10/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CUDA_BIN_PATH', '/usr/local/cuda/bin'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble/install')]), 'shell': False}
+[4.819411] (-) TimerEvent: {}
+[4.920069] (-) TimerEvent: {}
+[4.923525] (pcl_conversions) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[4.923997] (pcl_conversions) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[5.020241] (-) TimerEvent: {}
+[5.120906] (-) TimerEvent: {}
+[5.221612] (-) TimerEvent: {}
+[5.244294] (slam_tools) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[5.321782] (-) TimerEvent: {}
+[5.422623] (-) TimerEvent: {}
+[5.523275] (-) TimerEvent: {}
+[5.623969] (-) TimerEvent: {}
+[5.724650] (-) TimerEvent: {}
+[5.825311] (-) TimerEvent: {}
+[5.854389] (slam_tools) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/local/lib/libpcl_common.so\n'}
+[5.855284] (slam_tools) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/local/lib/libpcl_kdtree.so\n'}
+[5.856099] (slam_tools) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/local/lib/libpcl_octree.so\n'}
+[5.856911] (slam_tools) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/local/lib/libpcl_search.so\n'}
+[5.857745] (slam_tools) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/local/lib/libpcl_sample_consensus.so\n'}
+[5.858576] (slam_tools) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/local/lib/libpcl_filters.so\n'}
+[5.859255] (slam_tools) StdoutLine: {'line': b'-- Found PCL_2D: /usr/local/include/pcl-1.14\n'}
+[5.859852] (slam_tools) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/local/include/pcl-1.14\n'}
+[5.860605] (slam_tools) StdoutLine: {'line': b'-- Found PCL_IO: /usr/local/lib/libpcl_io.so\n'}
+[5.861546] (slam_tools) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/local/lib/libpcl_features.so\n'}
+[5.862598] (slam_tools) StdoutLine: {'line': b'-- Found PCL_ML: /usr/local/lib/libpcl_ml.so\n'}
+[5.863403] (slam_tools) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/local/lib/libpcl_segmentation.so\n'}
+[5.864561] (slam_tools) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/local/lib/libpcl_visualization.so\n'}
+[5.865555] (slam_tools) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/local/lib/libpcl_surface.so\n'}
+[5.866605] (slam_tools) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/local/lib/libpcl_registration.so\n'}
+[5.867608] (slam_tools) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/local/lib/libpcl_keypoints.so\n'}
+[5.868570] (slam_tools) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/local/lib/libpcl_tracking.so\n'}
+[5.869489] (slam_tools) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/local/lib/libpcl_recognition.so\n'}
+[5.870633] (slam_tools) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/local/lib/libpcl_stereo.so\n'}
+[5.871492] (slam_tools) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/local/lib/libpcl_outofcore.so\n'}
+[5.872697] (slam_tools) StdoutLine: {'line': b'-- Found PCL_GPU_CONTAINERS: /usr/local/lib/libpcl_gpu_containers.so\n'}
+[5.873765] (slam_tools) StdoutLine: {'line': b'-- Found PCL_GPU_UTILS: /usr/local/lib/libpcl_gpu_utils.so\n'}
+[5.874891] (slam_tools) StdoutLine: {'line': b'-- Found PCL_GPU_OCTREE: /usr/local/lib/libpcl_gpu_octree.so\n'}
+[5.876015] (slam_tools) StdoutLine: {'line': b'-- Found PCL_GPU_FEATURES: /usr/local/lib/libpcl_gpu_features.so\n'}
+[5.877160] (slam_tools) StdoutLine: {'line': b'-- Found PCL_GPU_SEGMENTATION: /usr/local/lib/libpcl_gpu_segmentation.so\n'}
+[5.878063] (slam_tools) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/local/lib/libpcl_people.so\n'}
+[5.898866] (slam_tools) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:13 (find_package):\n'}
+[5.899381] (slam_tools) StderrLine: {'line': b'  By not providing "Findpcl.cmake" in CMAKE_MODULE_PATH this project has\n'}
+[5.899523] (slam_tools) StderrLine: {'line': b'  asked CMake to find a package configuration file provided by "pcl", but\n'}
+[5.899643] (slam_tools) StderrLine: {'line': b'  CMake did not find one.\n'}
+[5.899765] (slam_tools) StderrLine: {'line': b'\n'}
+[5.899875] (slam_tools) StderrLine: {'line': b'  Could not find a package configuration file provided by "pcl" with any of\n'}
+[5.899979] (slam_tools) StderrLine: {'line': b'  the following names:\n'}
+[5.900083] (slam_tools) StderrLine: {'line': b'\n'}
+[5.900189] (slam_tools) StderrLine: {'line': b'    pclConfig.cmake\n'}
+[5.900293] (slam_tools) StderrLine: {'line': b'    pcl-config.cmake\n'}
+[5.900395] (slam_tools) StderrLine: {'line': b'\n'}
+[5.900496] (slam_tools) StderrLine: {'line': b'  Add the installation prefix of "pcl" to CMAKE_PREFIX_PATH or set "pcl_DIR"\n'}
+[5.900596] (slam_tools) StderrLine: {'line': b'  to a directory containing one of the above files.  If "pcl" provides a\n'}
+[5.900701] (slam_tools) StderrLine: {'line': b'  separate development package or SDK, be sure it has been installed.\n'}
+[5.900801] (slam_tools) StderrLine: {'line': b'\n'}
+[5.900928] (slam_tools) StderrLine: {'line': b'\x1b[0m\n'}
+[5.901030] (slam_tools) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[5.925439] (-) TimerEvent: {}
+[5.983031] (slam_tools) CommandEnded: {'returncode': 1}
+[6.025592] (-) TimerEvent: {}
+[6.033747] (pcl_conversions) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[6.065269] (pcl_conversions) StdoutLine: {'line': b'[ 50%] Built target gtest_main\n'}
+[6.125987] (-) TimerEvent: {}
+[6.158075] (slam_tools) JobEnded: {'identifier': 'slam_tools', 'rc': 1}
+[6.226206] (-) TimerEvent: {}
+[6.326961] (-) TimerEvent: {}
+[6.427743] (-) TimerEvent: {}
+[6.528597] (-) TimerEvent: {}
+[6.629458] (-) TimerEvent: {}
+[6.730328] (-) TimerEvent: {}
+[6.831184] (-) TimerEvent: {}
+[6.932011] (-) TimerEvent: {}
+[7.032677] (-) TimerEvent: {}
+[7.133500] (-) TimerEvent: {}
+[7.234310] (-) TimerEvent: {}
+[7.335159] (-) TimerEvent: {}
+[7.435998] (-) TimerEvent: {}
+[7.536851] (-) TimerEvent: {}
+[7.637701] (-) TimerEvent: {}
+[7.738557] (-) TimerEvent: {}
+[7.839401] (-) TimerEvent: {}
+[7.940268] (-) TimerEvent: {}
+[8.041331] (-) TimerEvent: {}
+[8.142236] (-) TimerEvent: {}
+[8.242937] (-) TimerEvent: {}
+[8.343574] (-) TimerEvent: {}
+[8.444211] (-) TimerEvent: {}
+[8.544907] (-) TimerEvent: {}
+[8.645743] (-) TimerEvent: {}
+[8.746606] (-) TimerEvent: {}
+[8.847444] (-) TimerEvent: {}
+[8.948273] (-) TimerEvent: {}
+[9.049111] (-) TimerEvent: {}
+[9.149949] (-) TimerEvent: {}
+[9.250816] (-) TimerEvent: {}
+[9.351644] (-) TimerEvent: {}
+[9.452537] (-) TimerEvent: {}
+[9.553410] (-) TimerEvent: {}
+[9.654307] (-) TimerEvent: {}
+[9.755174] (-) TimerEvent: {}
+[9.769001] (pcl_conversions) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[9.855364] (-) TimerEvent: {}
+[9.864480] (pcl_conversions) StdoutLine: {'line': b'[ 66%] Built target gtest\n'}
+[9.883620] (pcl_conversions) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/pcl_conversions-test.dir/test/test_pcl_conversions.cpp.o\x1b[0m\n'}
+[9.955589] (-) TimerEvent: {}
+[10.056451] (-) TimerEvent: {}
+[10.157304] (-) TimerEvent: {}
+[10.258135] (-) TimerEvent: {}
+[10.358843] (-) TimerEvent: {}
+[10.459661] (-) TimerEvent: {}
+[10.560354] (-) TimerEvent: {}
+[10.661092] (-) TimerEvent: {}
+[10.761941] (-) TimerEvent: {}
+[10.862871] (-) TimerEvent: {}
+[10.963702] (-) TimerEvent: {}
+[11.064565] (-) TimerEvent: {}
+[11.166298] (-) TimerEvent: {}
+[11.267041] (-) TimerEvent: {}
+[11.367772] (-) TimerEvent: {}
+[11.468647] (-) TimerEvent: {}
+[11.569369] (-) TimerEvent: {}
+[11.670286] (-) TimerEvent: {}
+[11.771153] (-) TimerEvent: {}
+[11.872018] (-) TimerEvent: {}
+[11.972874] (-) TimerEvent: {}
+[12.073725] (-) TimerEvent: {}
+[12.174632] (-) TimerEvent: {}
+[12.275474] (-) TimerEvent: {}
+[12.376327] (-) TimerEvent: {}
+[12.477192] (-) TimerEvent: {}
+[12.578055] (-) TimerEvent: {}
+[12.678950] (-) TimerEvent: {}
+[12.779824] (-) TimerEvent: {}
+[12.880863] (-) TimerEvent: {}
+[12.981720] (-) TimerEvent: {}
+[13.082628] (-) TimerEvent: {}
+[13.183443] (-) TimerEvent: {}
+[13.284130] (-) TimerEvent: {}
+[13.384984] (-) TimerEvent: {}
+[13.485820] (-) TimerEvent: {}
+[13.586664] (-) TimerEvent: {}
+[13.687542] (-) TimerEvent: {}
+[13.788531] (-) TimerEvent: {}
+[13.889621] (-) TimerEvent: {}
+[13.990530] (-) TimerEvent: {}
+[14.091392] (-) TimerEvent: {}
+[14.192267] (-) TimerEvent: {}
+[14.293122] (-) TimerEvent: {}
+[14.393986] (-) TimerEvent: {}
+[14.494861] (-) TimerEvent: {}
+[14.595886] (-) TimerEvent: {}
+[14.696751] (-) TimerEvent: {}
+[14.765142] (pcl_conversions) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/pcl_conversions-test.dir/build.make:76: CMakeFiles/pcl_conversions-test.dir/test/test_pcl_conversions.cpp.o] Interrupt\n'}
+[14.765604] (pcl_conversions) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:156: CMakeFiles/pcl_conversions-test.dir/all] Interrupt\n'}
+[14.766361] (pcl_conversions) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[14.766737] (pcl_conversions) StderrLine: {'line': b'  File "/usr/local/bin/cmake", line 8, in <module>\n'}
+[14.766978] (pcl_conversions) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Interrupt\n'}
+[14.767110] (pcl_conversions) StderrLine: {'line': b'    sys.exit(cmake())\n'}
+[14.767232] (pcl_conversions) StderrLine: {'line': b'  File "/usr/local/lib/python3.10/dist-packages/cmake/__init__.py", line 51, in cmake\n'}
+[14.767420] (pcl_conversions) StderrLine: {'line': b"    raise SystemExit(_program('cmake', sys.argv[1:]))\n"}
+[14.767538] (pcl_conversions) StderrLine: {'line': b'  File "/usr/local/lib/python3.10/dist-packages/cmake/__init__.py", line 47, in _program\n'}
+[14.767702] (pcl_conversions) StderrLine: {'line': b'    return subprocess.call([os.path.join(CMAKE_BIN_DIR, name), *args], close_fds=False)\n'}
+[14.767818] (pcl_conversions) StderrLine: {'line': b'  File "/usr/lib/python3.10/subprocess.py", line 347, in call\n'}
+[14.767928] (pcl_conversions) StderrLine: {'line': b'    return p.wait(timeout=timeout)\n'}
+[14.768036] (pcl_conversions) StderrLine: {'line': b'  File "/usr/lib/python3.10/subprocess.py", line 1209, in wait\n'}
+[14.768143] (pcl_conversions) StderrLine: {'line': b'    return self._wait(timeout=timeout)\n'}
+[14.768249] (pcl_conversions) StderrLine: {'line': b'  File "/usr/lib/python3.10/subprocess.py", line 1959, in _wait\n'}
+[14.768354] (pcl_conversions) StderrLine: {'line': b'    (pid, sts) = self._try_wait(0)\n'}
+[14.768459] (pcl_conversions) StderrLine: {'line': b'  File "/usr/lib/python3.10/subprocess.py", line 1917, in _try_wait\n'}
+[14.768567] (pcl_conversions) StderrLine: {'line': b'    (pid, sts) = os.waitpid(self.pid, wait_flags)\n'}
+[14.768674] (pcl_conversions) StderrLine: {'line': b'KeyboardInterrupt\n'}
+[14.796905] (-) TimerEvent: {}
+[14.805126] (pcl_conversions) JobEnded: {'identifier': 'pcl_conversions', 'rc': 'SIGINT'}
+[14.817510] (livox_ros_driver2) JobSkipped: {'identifier': 'livox_ros_driver2'}
+[14.818021] (pcl_ros) JobSkipped: {'identifier': 'pcl_ros'}
+[14.818195] (fast_lio) JobSkipped: {'identifier': 'fast_lio'}
+[14.818310] (perception_pcl) JobSkipped: {'identifier': 'perception_pcl'}
+[14.818404] (-) EventReactorShutdown: {}

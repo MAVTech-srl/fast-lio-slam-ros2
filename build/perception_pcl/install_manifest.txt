@@ -1,0 +1,15 @@
+/workspaces/fast_lio_ros2/install/perception_pcl/share/ament_index/resource_index/package_run_dependencies/perception_pcl
+/workspaces/fast_lio_ros2/install/perception_pcl/share/ament_index/resource_index/parent_prefix_path/perception_pcl
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/environment/ament_prefix_path.sh
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/environment/ament_prefix_path.dsv
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/environment/path.sh
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/environment/path.dsv
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/local_setup.bash
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/local_setup.sh
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/local_setup.zsh
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/local_setup.dsv
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.dsv
+/workspaces/fast_lio_ros2/install/perception_pcl/share/ament_index/resource_index/packages/perception_pcl
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/cmake/perception_pclConfig.cmake
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/cmake/perception_pclConfig-version.cmake
+/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.xml

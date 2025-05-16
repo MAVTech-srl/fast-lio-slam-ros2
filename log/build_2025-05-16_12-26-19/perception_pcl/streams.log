@@ -1,0 +1,46 @@
+[0.027s] Invoking command in '/workspaces/fast_lio_ros2/build/perception_pcl': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/perception_pcl
+[0.267s] -- The C compiler identification is GNU 11.4.0
+[0.363s] -- The CXX compiler identification is GNU 11.4.0
+[0.382s] -- Detecting C compiler ABI info
+[0.500s] -- Detecting C compiler ABI info - done
+[0.524s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.527s] -- Detecting C compile features
+[0.528s] -- Detecting C compile features - done
+[0.541s] -- Detecting CXX compiler ABI info
+[0.701s] -- Detecting CXX compiler ABI info - done
+[0.727s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.727s] -- Detecting CXX compile features
+[0.728s] -- Detecting CXX compile features - done
+[0.735s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/install/share/ament_cmake/cmake)
+[1.025s] -- Found Python3: /usr/local/bin/python3 (found version "3.10.12") found components: Interpreter
+[1.336s] -- Configuring done (1.2s)
+[1.348s] [33mCMake Warning:
+[1.348s]   Manually-specified variables were not used by the project:
+[1.348s] 
+[1.348s]     HUMBLE_ROS
+[1.348s]     ROS_EDITION
+[1.349s] 
+[1.349s] [0m
+[1.349s] -- Generating done (0.0s)
+[1.350s] -- Build files have been written to: /workspaces/fast_lio_ros2/build/perception_pcl
+[1.400s] Invoked command in '/workspaces/fast_lio_ros2/build/perception_pcl' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/perception_pcl
+[1.402s] Invoking command in '/workspaces/fast_lio_ros2/build/perception_pcl': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/perception_pcl -- -j8 -l8
+[1.596s] Invoked command in '/workspaces/fast_lio_ros2/build/perception_pcl' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/perception_pcl -- -j8 -l8
+[1.800s] Invoking command in '/workspaces/fast_lio_ros2/build/perception_pcl': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/perception_pcl
+[1.921s] -- Install configuration: ""
+[1.921s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/ament_index/resource_index/package_run_dependencies/perception_pcl
+[1.922s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/ament_index/resource_index/parent_prefix_path/perception_pcl
+[1.922s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/environment/ament_prefix_path.sh
+[1.922s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/environment/ament_prefix_path.dsv
+[1.922s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/environment/path.sh
+[1.923s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/environment/path.dsv
+[1.923s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/local_setup.bash
+[1.923s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/local_setup.sh
+[1.923s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/local_setup.zsh
+[1.924s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/local_setup.dsv
+[1.924s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.dsv
+[1.924s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/ament_index/resource_index/packages/perception_pcl
+[1.924s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/cmake/perception_pclConfig.cmake
+[1.925s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/cmake/perception_pclConfig-version.cmake
+[1.925s] -- Installing: /workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.xml
+[1.971s] Invoked command in '/workspaces/fast_lio_ros2/build/perception_pcl' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/perception_pcl

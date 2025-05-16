@@ -1,0 +1,13 @@
+[submodule "src/fast-lio"]
+	path = src/fast-lio
+	url = https://github.com/Ericsii/FAST_LIO.git
+[submodule "src/livox_ros_driver2"]
+	path = src/livox_ros_driver2
+	url = git@github.com:MAVTech-srl/livox_ros_driver2.git
+[submodule "src/perception_pcl"]
+	path = src/perception_pcl
+	url = https://github.com/ros-perception/perception_pcl.git
+	branch = humble
+[submodule "src/slam_tools"]
+	path = src/slam_tools
+	url = git@github.com:MAVTech-srl/slam_tools.git

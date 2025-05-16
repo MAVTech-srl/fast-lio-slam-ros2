@@ -1,0 +1,6 @@
+{
+  "package_name": "fast_lio",
+  "non_idl_tuples": [
+    "/workspaces/fast_lio_ros2/src/fast-lio:msg/Pose6D.msg"
+  ]
+}

@@ -1,0 +1,4 @@
+Invoking command in '/workspaces/fast_lio_ros2/build/slam_tools': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/slam_tools -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/slam_tools
+Invoked command in '/workspaces/fast_lio_ros2/build/slam_tools' returned '0': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/slam_tools -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/slam_tools
+Invoking command in '/workspaces/fast_lio_ros2/build/slam_tools': /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/slam_tools -- -j8 -l8
+Invoked command in '/workspaces/fast_lio_ros2/build/slam_tools' returned '2': /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/slam_tools -- -j8 -l8

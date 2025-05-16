@@ -1,0 +1,120 @@
+[0.050s] Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_conversions
+[0.274s] -- The C compiler identification is GNU 11.4.0
+[0.375s] -- The CXX compiler identification is GNU 11.4.0
+[0.403s] -- Detecting C compiler ABI info
+[0.527s] -- Detecting C compiler ABI info - done
+[0.556s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.556s] -- Detecting C compile features
+[0.556s] -- Detecting C compile features - done
+[0.561s] -- Detecting CXX compiler ABI info
+[0.712s] -- Detecting CXX compiler ABI info - done
+[0.736s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.736s] -- Detecting CXX compile features
+[0.737s] -- Detecting CXX compile features - done
+[0.742s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/install/share/ament_cmake/cmake)
+[1.035s] -- Found Python3: /usr/local/bin/python3 (found version "3.10.12") found components: Interpreter
+[1.213s] [33mCMake Warning (dev) at CMakeLists.txt:14 (find_package):
+[1.213s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.213s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.213s]   set the policy and suppress this warning.
+[1.213s] 
+[1.213s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.213s] [0m
+[1.224s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")
+[1.239s] -- Found message_filters: 4.3.5 (/opt/ros/humble/install/share/message_filters/cmake)
+[1.316s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_c/cmake)
+[1.326s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/install/share/rosidl_adapter/cmake)
+[1.340s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_cpp/cmake)
+[1.363s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.393s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.478s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/install/share/rmw_implementation_cmake/cmake)
+[1.482s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/install/share/rmw_fastrtps_cpp/cmake)
+[1.636s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")
+[1.682s] -- Found FastRTPS: /opt/ros/humble/install/include
+[1.756s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.770s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.891s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.892s] -- Found Threads: TRUE
+[2.008s] [33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):
+[2.008s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[2.009s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[2.009s]   set the policy and suppress this warning.
+[2.009s] 
+[2.009s] Call Stack (most recent call first):
+[2.009s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)
+[2.010s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+[2.010s]   CMakeLists.txt:17 (find_package)
+[2.010s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.010s] [0m
+[2.123s] -- Checking for module 'libusb-1.0'
+[2.148s] --   Found libusb-1.0, version 1.0.25
+[2.212s] -- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so
+[2.215s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.314s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.319s] -- Could NOT find Pcap (missing: PCAP_LIBRARIES PCAP_INCLUDE_DIRS) 
+[2.341s] -- Found ZLIB: /usr/lib/aarch64-linux-gnu/libz.so (found version "1.2.11")
+[2.368s] -- Found PNG: /usr/lib/aarch64-linux-gnu/libpng.so (found version "1.6.37")
+[4.515s] -- Found OpenMP_CXX: -fopenmp (found version "4.5")
+[4.515s] -- Found OpenMP: TRUE (found version "4.5") found components: CXX
+[4.516s] [33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):
+[4.516s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[4.516s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[4.516s]   set the policy and suppress this warning.
+[4.516s] 
+[4.516s] Call Stack (most recent call first):
+[4.517s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)
+[4.517s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+[4.517s]   CMakeLists.txt:17 (find_package)
+[4.517s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.517s] [0m
+[4.531s] -- Found PCL_COMMON: /usr/local/lib/libpcl_common.so
+[4.531s] -- Found PCL_OCTREE: /usr/local/lib/libpcl_octree.so
+[4.532s] -- Found PCL_IO: /usr/local/lib/libpcl_io.so
+[4.535s] -- Found pcl_msgs: 1.0.0 (/opt/ros/humble/install/share/pcl_msgs/cmake)
+[4.635s] -- Found ament_cmake_gtest: 1.3.10 (/opt/ros/humble/install/share/ament_cmake_gtest/cmake)
+[4.638s] -- Found gtest sources under '/opt/ros/humble/install/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[4.778s] -- Configuring done (4.6s)
+[4.851s] [33mCMake Warning:
+[4.851s]   Manually-specified variables were not used by the project:
+[4.851s] 
+[4.851s]     HUMBLE_ROS
+[4.851s]     ROS_EDITION
+[4.851s] 
+[4.852s] [0m
+[4.852s] -- Generating done (0.1s)
+[4.856s] -- Build files have been written to: /workspaces/fast_lio_ros2/build/pcl_conversions
+[4.957s] Invoked command in '/workspaces/fast_lio_ros2/build/pcl_conversions' returned '0': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_conversions
+[4.966s] Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/pcl_conversions -- -j8 -l8
+[5.147s] [ 16%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[5.154s] [ 33%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[6.359s] [ 50%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[6.379s] [ 50%] Built target gtest_main
+[10.304s] [ 66%] [32m[1mLinking CXX static library libgtest.a[0m
+[10.386s] [ 66%] Built target gtest
+[10.403s] [ 83%] [32mBuilding CXX object CMakeFiles/pcl_conversions-test.dir/test/test_pcl_conversions.cpp.o[0m
+[23.412s] [100%] [32m[1mLinking CXX executable pcl_conversions-test[0m
+[24.063s] [100%] Built target pcl_conversions-test
+[24.106s] Invoked command in '/workspaces/fast_lio_ros2/build/pcl_conversions' returned '0': /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/pcl_conversions -- -j8 -l8
+[24.450s] Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/pcl_conversions
+[24.571s] -- Install configuration: ""
+[24.571s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/include/pcl_conversions
+[24.572s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/include/pcl_conversions/pcl_conversions
+[24.572s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/include/pcl_conversions/pcl_conversions/pcl_conversions.h
+[24.572s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/ament_index/resource_index/package_run_dependencies/pcl_conversions
+[24.572s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/ament_index/resource_index/parent_prefix_path/pcl_conversions
+[24.573s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/environment/ament_prefix_path.sh
+[24.573s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/environment/ament_prefix_path.dsv
+[24.573s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/environment/path.sh
+[24.573s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/environment/path.dsv
+[24.574s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/local_setup.bash
+[24.574s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/local_setup.sh
+[24.574s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/local_setup.zsh
+[24.574s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/local_setup.dsv
+[24.574s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.dsv
+[24.575s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/ament_index/resource_index/packages/pcl_conversions
+[24.575s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/cmake/ament_cmake_export_include_directories-extras.cmake
+[24.575s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake
+[24.575s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake
+[24.576s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/cmake/pcl_conversionsConfig-version.cmake
+[24.576s] -- Installing: /workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.xml
+[24.614s] Invoked command in '/workspaces/fast_lio_ros2/build/pcl_conversions' returned '0': /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/pcl_conversions

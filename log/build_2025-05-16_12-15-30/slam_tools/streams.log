@@ -1,0 +1,143 @@
+[0.026s] Invoking command in '/workspaces/fast_lio_ros2/build/slam_tools': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/slam_tools -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/slam_tools
+[0.224s] -- The C compiler identification is GNU 11.4.0
+[0.322s] -- The CXX compiler identification is GNU 11.4.0
+[0.341s] -- Detecting C compiler ABI info
+[0.458s] -- Detecting C compiler ABI info - done
+[0.491s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.492s] -- Detecting C compile features
+[0.492s] -- Detecting C compile features - done
+[0.503s] -- Detecting CXX compiler ABI info
+[0.674s] -- Detecting CXX compiler ABI info - done
+[0.705s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.706s] -- Detecting CXX compile features
+[0.707s] -- Detecting CXX compile features - done
+[0.714s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/install/share/ament_cmake/cmake)
+[0.973s] -- Found Python3: /usr/local/bin/python3 (found version "3.10.12") found components: Interpreter
+[1.158s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/install/share/rclcpp/cmake)
+[1.237s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_c/cmake)
+[1.245s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/install/share/rosidl_adapter/cmake)
+[1.261s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_cpp/cmake)
+[1.283s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.314s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.394s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/install/share/rmw_implementation_cmake/cmake)
+[1.398s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/install/share/rmw_fastrtps_cpp/cmake)
+[1.544s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")
+[1.599s] -- Found FastRTPS: /opt/ros/humble/install/include
+[1.673s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.687s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.795s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.797s] -- Found Threads: TRUE
+[1.903s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/install/share/sensor_msgs/cmake)
+[1.964s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/install/share/pcl_conversions/cmake)
+[2.041s] [33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):
+[2.042s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[2.042s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[2.042s]   set the policy and suppress this warning.
+[2.042s] 
+[2.042s] Call Stack (most recent call first):
+[2.042s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)
+[2.042s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+[2.043s]   /opt/ros/humble/install/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[2.043s]   /opt/ros/humble/install/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[2.043s]   CMakeLists.txt:12 (find_package)
+[2.043s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.043s] [0m
+[2.070s] [33mCMake Warning (dev) at /usr/local/share/pcl-1.14/Modules/FindFLANN.cmake:45 (find_package):
+[2.070s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[2.071s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[2.071s]   cmake_policy command to set the policy and suppress this warning.
+[2.071s] 
+[2.072s]   CMake variable FLANN_ROOT is set to:
+[2.072s] 
+[2.072s]     /usr
+[2.072s] 
+[2.072s]   For compatibility, find_package is ignoring the variable, but code in a
+[2.072s]   .cmake module might still use it.
+[2.072s] Call Stack (most recent call first):
+[2.072s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:258 (find_package)
+[2.072s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:303 (find_flann)
+[2.073s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+[2.073s]   /opt/ros/humble/install/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[2.073s]   /opt/ros/humble/install/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[2.073s]   CMakeLists.txt:12 (find_package)
+[2.073s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.073s] [0m
+[2.094s] -- Checking for module 'flann'
+[2.117s] --   Found flann, version 1.9.1
+[2.180s] -- Found FLANN: /usr/lib/aarch64-linux-gnu/libflann_cpp.so
+[2.180s] -- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)
+[2.599s] -- Found OpenMP_CXX: -fopenmp (found version "4.5")
+[2.600s] -- Found OpenMP: TRUE (found version "4.5") found components: CXX
+[2.700s] -- Checking for module 'libusb-1.0'
+[2.726s] --   Found libusb-1.0, version 1.0.25
+[2.790s] -- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so
+[2.793s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.896s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.901s] -- Could NOT find Pcap (missing: PCAP_LIBRARIES PCAP_INCLUDE_DIRS) 
+[2.923s] -- Found ZLIB: /usr/lib/aarch64-linux-gnu/libz.so (found version "1.2.11")
+[2.950s] -- Found PNG: /usr/lib/aarch64-linux-gnu/libpng.so (found version "1.6.37")
+[4.580s] [33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):
+[4.581s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[4.581s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[4.581s]   set the policy and suppress this warning.
+[4.581s] 
+[4.581s] Call Stack (most recent call first):
+[4.581s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)
+[4.581s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+[4.581s]   /opt/ros/humble/install/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[4.581s]   /opt/ros/humble/install/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[4.582s]   CMakeLists.txt:12 (find_package)
+[4.582s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.582s] [0m
+[4.614s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.629s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[5.258s] -- Found Qhull version 8.0.2
+[5.903s] -- Found PCL_COMMON: /usr/local/lib/libpcl_common.so
+[5.903s] -- Found PCL_KDTREE: /usr/local/lib/libpcl_kdtree.so
+[5.904s] -- Found PCL_OCTREE: /usr/local/lib/libpcl_octree.so
+[5.905s] -- Found PCL_SEARCH: /usr/local/lib/libpcl_search.so
+[5.906s] -- Found PCL_SAMPLE_CONSENSUS: /usr/local/lib/libpcl_sample_consensus.so
+[5.907s] -- Found PCL_FILTERS: /usr/local/lib/libpcl_filters.so
+[5.907s] -- Found PCL_2D: /usr/local/include/pcl-1.14
+[5.908s] -- Found PCL_GEOMETRY: /usr/local/include/pcl-1.14
+[5.909s] -- Found PCL_IO: /usr/local/lib/libpcl_io.so
+[5.910s] -- Found PCL_FEATURES: /usr/local/lib/libpcl_features.so
+[5.911s] -- Found PCL_ML: /usr/local/lib/libpcl_ml.so
+[5.912s] -- Found PCL_SEGMENTATION: /usr/local/lib/libpcl_segmentation.so
+[5.913s] -- Found PCL_VISUALIZATION: /usr/local/lib/libpcl_visualization.so
+[5.914s] -- Found PCL_SURFACE: /usr/local/lib/libpcl_surface.so
+[5.915s] -- Found PCL_REGISTRATION: /usr/local/lib/libpcl_registration.so
+[5.916s] -- Found PCL_KEYPOINTS: /usr/local/lib/libpcl_keypoints.so
+[5.917s] -- Found PCL_TRACKING: /usr/local/lib/libpcl_tracking.so
+[5.918s] -- Found PCL_RECOGNITION: /usr/local/lib/libpcl_recognition.so
+[5.919s] -- Found PCL_STEREO: /usr/local/lib/libpcl_stereo.so
+[5.920s] -- Found PCL_OUTOFCORE: /usr/local/lib/libpcl_outofcore.so
+[5.921s] -- Found PCL_GPU_CONTAINERS: /usr/local/lib/libpcl_gpu_containers.so
+[5.923s] -- Found PCL_GPU_UTILS: /usr/local/lib/libpcl_gpu_utils.so
+[5.924s] -- Found PCL_GPU_OCTREE: /usr/local/lib/libpcl_gpu_octree.so
+[5.925s] -- Found PCL_GPU_FEATURES: /usr/local/lib/libpcl_gpu_features.so
+[5.926s] -- Found PCL_GPU_SEGMENTATION: /usr/local/lib/libpcl_gpu_segmentation.so
+[5.927s] -- Found PCL_PEOPLE: /usr/local/lib/libpcl_people.so
+[5.931s] [33mCMake Warning (dev) at CMakeLists.txt:13 (find_package):
+[5.931s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[5.931s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[5.931s]   command to set the policy and suppress this warning.
+[5.931s] 
+[5.931s]   CMake variable PCL_ROOT is set to:
+[5.931s] 
+[5.932s]     /usr/local
+[5.932s] 
+[5.932s]   For compatibility, CMake is ignoring the variable.
+[5.932s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[5.932s] [0m
+[5.946s] -- looking for PCL_PATHS=/USR/LOCAL/SHARE/PCL-1.14/
+[5.947s] -- Could NOT find PCL_PATHS=/USR/LOCAL/SHARE/PCL-1.14/ (missing: PCL_PATHS=/USR/LOCAL/SHARE/PCL-1.14/_LIBRARY PCL_PATHS=/USR/LOCAL/SHARE/PCL-1.14/_INCLUDE_DIR) 
+[5.948s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_outofcore;pcl_gpu_containers;pcl_gpu_utils;pcl_gpu_octree;pcl_gpu_features;pcl_gpu_segmentation;pcl_people;Boost::system;Boost::iostreams;Boost::filesystem;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::RenderingContextOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL (Required is at least version "1.14")
+[5.949s] [31mCMake Error at /opt/ros/humble/install/share/ament_cmake_target_dependencies/cmake/ament_target_dependencies.cmake:42 (message):
+[5.950s]   ament_target_dependencies() the first argument must be a valid target name
+[5.950s] Call Stack (most recent call first):
+[5.950s]   CMakeLists.txt:22 (ament_target_dependencies)
+[5.950s] 
+[5.950s] [0m
+[5.950s] -- Configuring incomplete, errors occurred!
+[6.046s] Invoked command in '/workspaces/fast_lio_ros2/build/slam_tools' returned '1': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/slam_tools -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/slam_tools

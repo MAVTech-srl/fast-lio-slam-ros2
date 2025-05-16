@@ -1,0 +1,19 @@
+{
+  "package_name": "fast_lio",
+  "output_dir": "/workspaces/fast_lio_ros2/build/fast_lio/rosidl_typesupport_fastrtps_c/fast_lio",
+  "template_dir": "/opt/ros/humble/install/share/rosidl_typesupport_fastrtps_c/resource",
+  "idl_tuples": [
+    "/workspaces/fast_lio_ros2/build/fast_lio/rosidl_adapter/fast_lio:msg/Pose6D.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/humble/install/lib/rosidl_typesupport_fastrtps_c/rosidl_typesupport_fastrtps_c",
+    "/opt/ros/humble/install/local/lib/python3.10/dist-packages/rosidl_typesupport_fastrtps_c/__init__.py",
+    "/opt/ros/humble/install/share/rosidl_typesupport_fastrtps_c/resource/idl__rosidl_typesupport_fastrtps_c.h.em",
+    "/opt/ros/humble/install/share/rosidl_typesupport_fastrtps_c/resource/idl__type_support_c.cpp.em",
+    "/opt/ros/humble/install/share/rosidl_typesupport_fastrtps_c/resource/msg__rosidl_typesupport_fastrtps_c.h.em",
+    "/opt/ros/humble/install/share/rosidl_typesupport_fastrtps_c/resource/msg__type_support_c.cpp.em",
+    "/opt/ros/humble/install/share/rosidl_typesupport_fastrtps_c/resource/srv__rosidl_typesupport_fastrtps_c.h.em",
+    "/opt/ros/humble/install/share/rosidl_typesupport_fastrtps_c/resource/srv__type_support_c.cpp.em",
+    "/workspaces/fast_lio_ros2/build/fast_lio/rosidl_adapter/fast_lio/msg/Pose6D.idl"
+  ]
+}

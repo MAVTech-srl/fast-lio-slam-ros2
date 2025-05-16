@@ -1,0 +1,23 @@
+[0.056s] Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/pcl_conversions -- -j8 -l8
+[0.240s] [ 33%] Built target gtest_main
+[0.247s] [ 66%] Built target gtest
+[0.267s] [ 83%] [32mBuilding CXX object CMakeFiles/pcl_conversions-test.dir/test/test_pcl_conversions.cpp.o[0m
+[7.989s] Traceback (most recent call last):
+[7.990s]   File "/usr/local/bin/cmake", line 8, in <module>
+[7.990s] gmake[2]: *** [CMakeFiles/pcl_conversions-test.dir/build.make:76: CMakeFiles/pcl_conversions-test.dir/test/test_pcl_conversions.cpp.o] Interrupt
+[7.991s]     sys.exit(cmake())
+[7.991s] gmake[1]: *** [CMakeFiles/Makefile2:156: CMakeFiles/pcl_conversions-test.dir/all] Interrupt
+[7.991s]   File "/usr/local/lib/python3.10/dist-packages/cmake/__init__.py", line 51, in cmake
+[7.991s]     raise SystemExit(_program('cmake', sys.argv[1:]))
+[7.991s]   File "/usr/local/lib/python3.10/dist-packages/cmake/__init__.py", line 47, in _program
+[7.991s] gmake: *** [Makefile:146: all] Interrupt
+[7.991s]     return subprocess.call([os.path.join(CMAKE_BIN_DIR, name), *args], close_fds=False)
+[7.991s]   File "/usr/lib/python3.10/subprocess.py", line 347, in call
+[7.991s]     return p.wait(timeout=timeout)
+[7.991s]   File "/usr/lib/python3.10/subprocess.py", line 1209, in wait
+[7.992s]     return self._wait(timeout=timeout)
+[7.992s]   File "/usr/lib/python3.10/subprocess.py", line 1959, in _wait
+[7.993s]     (pid, sts) = self._try_wait(0)
+[7.993s]   File "/usr/lib/python3.10/subprocess.py", line 1917, in _try_wait
+[7.993s]     (pid, sts) = os.waitpid(self.pid, wait_flags)
+[7.993s] KeyboardInterrupt

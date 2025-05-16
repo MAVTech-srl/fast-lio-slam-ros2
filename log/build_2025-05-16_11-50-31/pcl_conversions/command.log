@@ -1,0 +1,1 @@
+Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_conversions

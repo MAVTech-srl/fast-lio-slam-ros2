@@ -1,0 +1,134 @@
+[0.171s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'list', '-p', '--base-paths', '/workspaces/fast_lio_ros2']
+[0.171s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='list', build_base='build', ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['/workspaces/fast_lio_ros2'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, topological_order=False, names_only=False, paths_only=True, topological_graph=False, topological_graph_dot=False, topological_graph_density=False, topological_graph_legend=False, topological_graph_dot_cluster=False, topological_graph_dot_include_skipped=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff89389ae0>, verb_extension=<colcon_package_information.verb.list.ListVerb object at 0xffff8956ddb0>, main=<bound method ListVerb.main of <colcon_package_information.verb.list.ListVerb object at 0xffff8956ddb0>>)
+[0.252s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.253s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/workspaces/fast_lio_ros2'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extension 'ignore'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extension 'ignore_ament_install'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extensions ['colcon_pkg']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extension 'colcon_pkg'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extensions ['colcon_meta']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extension 'colcon_meta'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extensions ['ros']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extension 'ros'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extensions ['cmake', 'python']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extension 'cmake'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extension 'python'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extensions ['python_setup_py']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2) by extension 'python_setup_py'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extension 'ignore'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extension 'ignore_ament_install'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extensions ['colcon_pkg']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extension 'colcon_pkg'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extensions ['colcon_meta']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extension 'colcon_meta'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extensions ['ros']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extension 'ros'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extensions ['cmake', 'python']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extension 'cmake'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extension 'python'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extensions ['python_setup_py']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/__pycache__) by extension 'python_setup_py'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/build) by extensions ['ignore', 'ignore_ament_install']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/build) by extension 'ignore'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/build) ignored
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/install) by extensions ['ignore', 'ignore_ament_install']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/install) by extension 'ignore'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/install) ignored
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/log) by extensions ['ignore', 'ignore_ament_install']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/log) by extension 'ignore'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/log) ignored
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extensions ['ignore', 'ignore_ament_install']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extension 'ignore'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extension 'ignore_ament_install'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extensions ['colcon_pkg']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extension 'colcon_pkg'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extensions ['colcon_meta']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extension 'colcon_meta'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extensions ['ros']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extension 'ros'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extensions ['cmake', 'python']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extension 'cmake'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extension 'python'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extensions ['python_setup_py']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src) by extension 'python_setup_py'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/fast-lio) by extensions ['ignore', 'ignore_ament_install']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/fast-lio) by extension 'ignore'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/fast-lio) by extension 'ignore_ament_install'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/fast-lio) by extensions ['colcon_pkg']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/fast-lio) by extension 'colcon_pkg'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/fast-lio) by extensions ['colcon_meta']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/fast-lio) by extension 'colcon_meta'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/fast-lio) by extensions ['ros']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/fast-lio) by extension 'ros'
+[0.294s] DEBUG:colcon.colcon_core.package_identification:Package '/workspaces/fast_lio_ros2/src/fast-lio' with type 'ros.ament_cmake' and name 'fast_lio'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/livox_ros_driver2) by extensions ['ignore', 'ignore_ament_install']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/livox_ros_driver2) by extension 'ignore'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/livox_ros_driver2) by extension 'ignore_ament_install'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/livox_ros_driver2) by extensions ['colcon_pkg']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/livox_ros_driver2) by extension 'colcon_pkg'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/livox_ros_driver2) by extensions ['colcon_meta']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/livox_ros_driver2) by extension 'colcon_meta'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/livox_ros_driver2) by extensions ['ros']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/livox_ros_driver2) by extension 'ros'
+[0.299s] DEBUG:colcon.colcon_core.package_identification:Package '/workspaces/fast_lio_ros2/src/livox_ros_driver2' with type 'ros.ament_cmake' and name 'livox_ros_driver2'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extensions ['ignore', 'ignore_ament_install']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extension 'ignore'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extension 'ignore_ament_install'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extensions ['colcon_pkg']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extension 'colcon_pkg'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extensions ['colcon_meta']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extension 'colcon_meta'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extensions ['ros']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extension 'ros'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extensions ['cmake', 'python']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extension 'cmake'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extension 'python'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extensions ['python_setup_py']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception) by extension 'python_setup_py'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions) by extensions ['ignore', 'ignore_ament_install']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions) by extension 'ignore'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions) by extension 'ignore_ament_install'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions) by extensions ['colcon_pkg']
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions) by extension 'colcon_pkg'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions) by extensions ['colcon_meta']
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions) by extension 'colcon_meta'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions) by extensions ['ros']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions) by extension 'ros'
+[0.307s] DEBUG:colcon.colcon_core.package_identification:Package '/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions' with type 'ros.ament_cmake' and name 'pcl_conversions'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros) by extension 'ignore'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros) by extension 'ignore_ament_install'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros) by extensions ['colcon_pkg']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros) by extension 'colcon_pkg'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros) by extensions ['colcon_meta']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros) by extension 'colcon_meta'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros) by extensions ['ros']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros) by extension 'ros'
+[0.312s] DEBUG:colcon.colcon_core.package_identification:Package '/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros' with type 'ros.ament_cmake' and name 'pcl_ros'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl) by extensions ['ignore', 'ignore_ament_install']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl) by extension 'ignore'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl) by extension 'ignore_ament_install'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl) by extensions ['colcon_pkg']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl) by extension 'colcon_pkg'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl) by extensions ['colcon_meta']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl) by extension 'colcon_meta'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl) by extensions ['ros']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl) by extension 'ros'
+[0.316s] DEBUG:colcon.colcon_core.package_identification:Package '/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl' with type 'ros.ament_cmake' and name 'perception_pcl'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/slam_tools) by extensions ['ignore', 'ignore_ament_install']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/slam_tools) by extension 'ignore'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/slam_tools) by extension 'ignore_ament_install'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/slam_tools) by extensions ['colcon_pkg']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/slam_tools) by extension 'colcon_pkg'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/slam_tools) by extensions ['colcon_meta']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/slam_tools) by extension 'colcon_meta'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/slam_tools) by extensions ['ros']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(/workspaces/fast_lio_ros2/src/slam_tools) by extension 'ros'
+[0.320s] DEBUG:colcon.colcon_core.package_identification:Package '/workspaces/fast_lio_ros2/src/slam_tools' with type 'ros.ament_cmake' and name 'slam_tools'
+[0.320s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults

@@ -1,0 +1,518 @@
+[0.183s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--cmake-args', '-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble']
+[0.183s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffb5ec93c0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb5ec8e80>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb5ec8e80>>)
+[0.257s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.257s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.258s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/workspaces/fast_lio_ros2'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'ignore'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'ignore_ament_install'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['colcon_pkg']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'colcon_pkg'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['colcon_meta']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'colcon_meta'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['ros']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'ros'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['cmake', 'python']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'cmake'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'python'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extensions ['python_setup_py']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(__pycache__) by extension 'python_setup_py'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/fast-lio) by extensions ['ignore', 'ignore_ament_install']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/fast-lio) by extension 'ignore'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/fast-lio) by extension 'ignore_ament_install'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/fast-lio) by extensions ['colcon_pkg']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/fast-lio) by extension 'colcon_pkg'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/fast-lio) by extensions ['colcon_meta']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/fast-lio) by extension 'colcon_meta'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/fast-lio) by extensions ['ros']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/fast-lio) by extension 'ros'
+[0.300s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fast-lio' with type 'ros.ament_cmake' and name 'fast_lio'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['ignore', 'ignore_ament_install']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'ignore'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'ignore_ament_install'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['colcon_pkg']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'colcon_pkg'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['colcon_meta']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'colcon_meta'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['ros']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'ros'
+[0.305s] DEBUG:colcon.colcon_core.package_identification:Package 'src/livox_ros_driver2' with type 'ros.ament_cmake' and name 'livox_ros_driver2'
+[0.306s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extensions ['ignore', 'ignore_ament_install']
+[0.306s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extension 'ignore'
+[0.306s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extension 'ignore_ament_install'
+[0.306s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extensions ['colcon_pkg']
+[0.306s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extension 'colcon_pkg'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extensions ['colcon_meta']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extension 'colcon_meta'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extensions ['ros']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extension 'ros'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extensions ['cmake', 'python']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extension 'cmake'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extension 'python'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extensions ['python_setup_py']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception) by extension 'python_setup_py'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_conversions) by extensions ['ignore', 'ignore_ament_install']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_conversions) by extension 'ignore'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_conversions) by extension 'ignore_ament_install'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_conversions) by extensions ['colcon_pkg']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_conversions) by extension 'colcon_pkg'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_conversions) by extensions ['colcon_meta']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_conversions) by extension 'colcon_meta'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_conversions) by extensions ['ros']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_conversions) by extension 'ros'
+[0.312s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pcl_perception/pcl_conversions' with type 'ros.ament_cmake' and name 'pcl_conversions'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_ros) by extension 'ignore'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_ros) by extension 'ignore_ament_install'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_ros) by extensions ['colcon_pkg']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_ros) by extension 'colcon_pkg'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_ros) by extensions ['colcon_meta']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_ros) by extension 'colcon_meta'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_ros) by extensions ['ros']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/pcl_ros) by extension 'ros'
+[0.317s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pcl_perception/pcl_ros' with type 'ros.ament_cmake' and name 'pcl_ros'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/perception_pcl) by extensions ['ignore', 'ignore_ament_install']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/perception_pcl) by extension 'ignore'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/perception_pcl) by extension 'ignore_ament_install'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/perception_pcl) by extensions ['colcon_pkg']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/perception_pcl) by extension 'colcon_pkg'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/perception_pcl) by extensions ['colcon_meta']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/perception_pcl) by extension 'colcon_meta'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/perception_pcl) by extensions ['ros']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/pcl_perception/perception_pcl) by extension 'ros'
+[0.319s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pcl_perception/perception_pcl' with type 'ros.ament_cmake' and name 'perception_pcl'
+[0.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_tools) by extensions ['ignore', 'ignore_ament_install']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_tools) by extension 'ignore'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_tools) by extension 'ignore_ament_install'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_tools) by extensions ['colcon_pkg']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_tools) by extension 'colcon_pkg'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_tools) by extensions ['colcon_meta']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_tools) by extension 'colcon_meta'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_tools) by extensions ['ros']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_tools) by extension 'ros'
+[0.321s] DEBUG:colcon.colcon_core.package_identification:Package 'src/slam_tools' with type 'ros.ament_cmake' and name 'slam_tools'
+[0.321s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.321s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.322s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.322s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.322s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'pcl_conversions' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble']'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'pcl_conversions' build argument 'cmake_target' from command line to 'None'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'pcl_conversions' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'pcl_conversions' build argument 'cmake_clean_cache' from command line to 'False'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'pcl_conversions' build argument 'cmake_clean_first' from command line to 'False'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'pcl_conversions' build argument 'cmake_force_configure' from command line to 'False'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'pcl_conversions' build argument 'ament_cmake_args' from command line to 'None'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'pcl_conversions' build argument 'catkin_cmake_args' from command line to 'None'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'pcl_conversions' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.361s] DEBUG:colcon.colcon_core.verb:Building package 'pcl_conversions' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/fast_lio_ros2/build/pcl_conversions', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/fast_lio_ros2/install/pcl_conversions', 'merge_install': False, 'path': '/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions', 'symlink_install': False, 'test_result_base': None}
+[0.362s] Level 5:colcon.colcon_core.verb:set package 'slam_tools' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble']'
+[0.362s] Level 5:colcon.colcon_core.verb:set package 'slam_tools' build argument 'cmake_target' from command line to 'None'
+[0.362s] Level 5:colcon.colcon_core.verb:set package 'slam_tools' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.362s] Level 5:colcon.colcon_core.verb:set package 'slam_tools' build argument 'cmake_clean_cache' from command line to 'False'
+[0.362s] Level 5:colcon.colcon_core.verb:set package 'slam_tools' build argument 'cmake_clean_first' from command line to 'False'
+[0.362s] Level 5:colcon.colcon_core.verb:set package 'slam_tools' build argument 'cmake_force_configure' from command line to 'False'
+[0.362s] Level 5:colcon.colcon_core.verb:set package 'slam_tools' build argument 'ament_cmake_args' from command line to 'None'
+[0.362s] Level 5:colcon.colcon_core.verb:set package 'slam_tools' build argument 'catkin_cmake_args' from command line to 'None'
+[0.362s] Level 5:colcon.colcon_core.verb:set package 'slam_tools' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.362s] DEBUG:colcon.colcon_core.verb:Building package 'slam_tools' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/fast_lio_ros2/build/slam_tools', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/fast_lio_ros2/install/slam_tools', 'merge_install': False, 'path': '/workspaces/fast_lio_ros2/src/slam_tools', 'symlink_install': False, 'test_result_base': None}
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble']'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_target' from command line to 'None'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_clean_first' from command line to 'False'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_force_configure' from command line to 'False'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'ament_cmake_args' from command line to 'None'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.363s] DEBUG:colcon.colcon_core.verb:Building package 'livox_ros_driver2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/fast_lio_ros2/build/livox_ros_driver2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/fast_lio_ros2/install/livox_ros_driver2', 'merge_install': False, 'path': '/workspaces/fast_lio_ros2/src/livox_ros_driver2', 'symlink_install': False, 'test_result_base': None}
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'pcl_ros' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble']'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'pcl_ros' build argument 'cmake_target' from command line to 'None'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'pcl_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'pcl_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'pcl_ros' build argument 'cmake_clean_first' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'pcl_ros' build argument 'cmake_force_configure' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'pcl_ros' build argument 'ament_cmake_args' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'pcl_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'pcl_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.364s] DEBUG:colcon.colcon_core.verb:Building package 'pcl_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/fast_lio_ros2/build/pcl_ros', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/fast_lio_ros2/install/pcl_ros', 'merge_install': False, 'path': '/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros', 'symlink_install': False, 'test_result_base': None}
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble']'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_target' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_clean_cache' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_clean_first' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_force_configure' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'ament_cmake_args' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'catkin_cmake_args' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.365s] DEBUG:colcon.colcon_core.verb:Building package 'fast_lio' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/fast_lio_ros2/build/fast_lio', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/fast_lio_ros2/install/fast_lio', 'merge_install': False, 'path': '/workspaces/fast_lio_ros2/src/fast-lio', 'symlink_install': False, 'test_result_base': None}
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'perception_pcl' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble']'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'perception_pcl' build argument 'cmake_target' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'perception_pcl' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'perception_pcl' build argument 'cmake_clean_cache' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'perception_pcl' build argument 'cmake_clean_first' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'perception_pcl' build argument 'cmake_force_configure' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'perception_pcl' build argument 'ament_cmake_args' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'perception_pcl' build argument 'catkin_cmake_args' from command line to 'None'
+[0.366s] Level 5:colcon.colcon_core.verb:set package 'perception_pcl' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.366s] DEBUG:colcon.colcon_core.verb:Building package 'perception_pcl' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/fast_lio_ros2/build/perception_pcl', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/fast_lio_ros2/install/perception_pcl', 'merge_install': False, 'path': '/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl', 'symlink_install': False, 'test_result_base': None}
+[0.366s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.368s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.368s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions' with build type 'ament_cmake'
+[0.369s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions'
+[0.373s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.373s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.374s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.397s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/fast_lio_ros2/src/slam_tools' with build type 'ament_cmake'
+[0.398s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/fast_lio_ros2/src/slam_tools'
+[0.399s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.399s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.421s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_conversions
+[0.432s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/slam_tools': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/slam_tools -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/slam_tools
+[5.328s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/pcl_conversions' returned '0': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_conversions
+[5.336s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/pcl_conversions -- -j8 -l8
+[7.338s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/slam_tools' returned '0': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/slam_tools -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/slam_tools
+[7.339s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/slam_tools': /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/slam_tools -- -j8 -l8
+[24.477s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/pcl_conversions' returned '0': /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/pcl_conversions -- -j8 -l8
+[24.820s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/pcl_conversions
+[24.984s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pcl_conversions)
+[24.985s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/pcl_conversions' returned '0': /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/pcl_conversions
+[24.990s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions' for CMake module files
+[24.991s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions' for CMake config files
+[24.992s] Level 1:colcon.colcon_core.shell:create_environment_hook('pcl_conversions', 'cmake_prefix_path')
+[24.993s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/hook/cmake_prefix_path.ps1'
+[24.995s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/hook/cmake_prefix_path.dsv'
+[24.996s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/hook/cmake_prefix_path.sh'
+[24.998s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions/bin'
+[24.998s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions/lib/pkgconfig/pcl_conversions.pc'
+[25.002s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions/lib/python3.10/site-packages'
+[25.003s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions/bin'
+[25.004s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.ps1'
+[25.006s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.dsv'
+[25.007s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.sh'
+[25.009s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.bash'
+[25.011s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.zsh'
+[25.012s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/pcl_conversions/share/colcon-core/packages/pcl_conversions)
+[25.194s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pcl_conversions)
+[25.194s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions' for CMake module files
+[25.196s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions' for CMake config files
+[25.197s] Level 1:colcon.colcon_core.shell:create_environment_hook('pcl_conversions', 'cmake_prefix_path')
+[25.198s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/hook/cmake_prefix_path.ps1'
+[25.199s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/hook/cmake_prefix_path.dsv'
+[25.201s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/hook/cmake_prefix_path.sh'
+[25.202s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions/bin'
+[25.203s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions/lib/pkgconfig/pcl_conversions.pc'
+[25.203s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions/lib/python3.10/site-packages'
+[25.203s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_conversions/bin'
+[25.204s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.ps1'
+[25.206s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.dsv'
+[25.207s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.sh'
+[25.208s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.bash'
+[25.208s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_conversions/share/pcl_conversions/package.zsh'
+[25.209s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/pcl_conversions/share/colcon-core/packages/pcl_conversions)
+[25.210s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros' with build type 'ament_cmake'
+[25.211s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros'
+[25.211s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[25.211s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[25.227s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/fast_lio_ros2/src/livox_ros_driver2' with build type 'ament_cmake'
+[25.227s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/fast_lio_ros2/src/livox_ros_driver2'
+[25.228s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[25.228s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[25.259s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/pcl_ros': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_ros
+[25.262s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/livox_ros_driver2': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/livox_ros_driver2
+[31.785s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/slam_tools' returned '0': /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/slam_tools -- -j8 -l8
+[32.019s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/slam_tools': /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/slam_tools
+[32.196s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(slam_tools)
+[32.197s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools' for CMake module files
+[32.198s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools' for CMake config files
+[32.198s] Level 1:colcon.colcon_core.shell:create_environment_hook('slam_tools', 'cmake_prefix_path')
+[32.199s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/hook/cmake_prefix_path.ps1'
+[32.200s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/hook/cmake_prefix_path.dsv'
+[32.202s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/hook/cmake_prefix_path.sh'
+[32.204s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools/lib'
+[32.204s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools/bin'
+[32.205s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools/lib/pkgconfig/slam_tools.pc'
+[32.206s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools/lib/python3.10/site-packages'
+[32.207s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools/bin'
+[32.207s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/package.ps1'
+[32.208s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/package.dsv'
+[32.209s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/package.sh'
+[32.211s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/slam_tools' returned '0': /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/slam_tools
+[32.211s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/package.bash'
+[32.213s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/package.zsh'
+[32.213s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/slam_tools/share/colcon-core/packages/slam_tools)
+[32.233s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/pcl_ros' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/pcl_ros -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_ros
+[32.236s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/pcl_ros': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/pcl_ros -- -j8 -l8
+[32.441s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(slam_tools)
+[32.441s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools' for CMake module files
+[32.442s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools' for CMake config files
+[32.444s] Level 1:colcon.colcon_core.shell:create_environment_hook('slam_tools', 'cmake_prefix_path')
+[32.444s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/hook/cmake_prefix_path.ps1'
+[32.445s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/hook/cmake_prefix_path.dsv'
+[32.446s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/hook/cmake_prefix_path.sh'
+[32.452s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools/lib'
+[32.452s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools/bin'
+[32.453s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools/lib/pkgconfig/slam_tools.pc'
+[32.454s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools/lib/python3.10/site-packages'
+[32.454s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/slam_tools/bin'
+[32.462s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/package.ps1'
+[32.464s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/package.dsv'
+[32.466s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/package.sh'
+[32.469s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/package.bash'
+[32.471s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/slam_tools/share/slam_tools/package.zsh'
+[32.473s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/slam_tools/share/colcon-core/packages/slam_tools)
+[36.906s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/livox_ros_driver2' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/livox_ros_driver2
+[36.907s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/livox_ros_driver2': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/livox_ros_driver2 -- -j8 -l8
+[61.312s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/pcl_ros' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/pcl_ros -- -j8 -l8
+[61.496s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/pcl_ros': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/pcl_ros
+[61.681s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pcl_ros)
+[61.682s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros' for CMake module files
+[61.682s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/pcl_ros' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/pcl_ros
+[61.683s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros' for CMake config files
+[61.684s] Level 1:colcon.colcon_core.shell:create_environment_hook('pcl_ros', 'cmake_prefix_path')
+[61.684s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/cmake_prefix_path.ps1'
+[61.685s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/cmake_prefix_path.dsv'
+[61.686s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/cmake_prefix_path.sh'
+[61.687s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros/lib'
+[61.687s] Level 1:colcon.colcon_core.shell:create_environment_hook('pcl_ros', 'ld_library_path_lib')
+[61.687s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/ld_library_path_lib.ps1'
+[61.688s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/ld_library_path_lib.dsv'
+[61.689s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/ld_library_path_lib.sh'
+[61.689s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros/bin'
+[61.689s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros/lib/pkgconfig/pcl_ros.pc'
+[61.690s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros/lib/python3.10/site-packages'
+[61.690s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros/bin'
+[61.691s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/package.ps1'
+[61.691s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/package.dsv'
+[61.692s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/package.sh'
+[61.693s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/package.bash'
+[61.694s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/package.zsh'
+[61.694s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/pcl_ros/share/colcon-core/packages/pcl_ros)
+[61.946s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pcl_ros)
+[61.947s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros' for CMake module files
+[61.948s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros' for CMake config files
+[61.949s] Level 1:colcon.colcon_core.shell:create_environment_hook('pcl_ros', 'cmake_prefix_path')
+[61.949s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/cmake_prefix_path.ps1'
+[61.951s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/cmake_prefix_path.dsv'
+[61.952s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/cmake_prefix_path.sh'
+[61.954s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros/lib'
+[61.954s] Level 1:colcon.colcon_core.shell:create_environment_hook('pcl_ros', 'ld_library_path_lib')
+[61.955s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/ld_library_path_lib.ps1'
+[61.955s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/ld_library_path_lib.dsv'
+[61.956s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/hook/ld_library_path_lib.sh'
+[61.957s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros/bin'
+[61.957s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros/lib/pkgconfig/pcl_ros.pc'
+[61.958s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros/lib/python3.10/site-packages'
+[61.958s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/pcl_ros/bin'
+[61.959s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/package.ps1'
+[61.960s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/package.dsv'
+[61.961s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/package.sh'
+[61.962s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/package.bash'
+[61.963s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/pcl_ros/share/pcl_ros/package.zsh'
+[61.964s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/pcl_ros/share/colcon-core/packages/pcl_ros)
+[61.966s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl' with build type 'ament_cmake'
+[61.966s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl'
+[61.967s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[61.967s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[61.994s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/perception_pcl': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/perception_pcl
+[63.366s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/perception_pcl' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/perception_pcl -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/perception_pcl
+[63.368s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/perception_pcl': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/perception_pcl -- -j8 -l8
+[63.562s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/perception_pcl' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/perception_pcl -- -j8 -l8
+[63.767s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/perception_pcl': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/perception_pcl
+[63.928s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(perception_pcl)
+[63.929s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl' for CMake module files
+[63.930s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl' for CMake config files
+[63.930s] Level 1:colcon.colcon_core.shell:create_environment_hook('perception_pcl', 'cmake_prefix_path')
+[63.931s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/hook/cmake_prefix_path.ps1'
+[63.932s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/hook/cmake_prefix_path.dsv'
+[63.933s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/hook/cmake_prefix_path.sh'
+[63.934s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl/bin'
+[63.935s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl/lib/pkgconfig/perception_pcl.pc'
+[63.935s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl/lib/python3.10/site-packages'
+[63.935s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl/bin'
+[63.936s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.ps1'
+[63.937s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.dsv'
+[63.938s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/perception_pcl' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/perception_pcl
+[63.939s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.sh'
+[63.939s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.bash'
+[63.940s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.zsh'
+[63.941s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/perception_pcl/share/colcon-core/packages/perception_pcl)
+[64.133s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(perception_pcl)
+[64.134s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl' for CMake module files
+[64.135s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl' for CMake config files
+[64.135s] Level 1:colcon.colcon_core.shell:create_environment_hook('perception_pcl', 'cmake_prefix_path')
+[64.136s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/hook/cmake_prefix_path.ps1'
+[64.137s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/hook/cmake_prefix_path.dsv'
+[64.138s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/hook/cmake_prefix_path.sh'
+[64.139s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl/bin'
+[64.139s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl/lib/pkgconfig/perception_pcl.pc'
+[64.140s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl/lib/python3.10/site-packages'
+[64.140s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/perception_pcl/bin'
+[64.141s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.ps1'
+[64.142s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.dsv'
+[64.143s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.sh'
+[64.144s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.bash'
+[64.145s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/perception_pcl/share/perception_pcl/package.zsh'
+[64.146s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/perception_pcl/share/colcon-core/packages/perception_pcl)
+[67.862s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/livox_ros_driver2' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/livox_ros_driver2 -- -j8 -l8
+[68.194s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/livox_ros_driver2': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/livox_ros_driver2
+[68.461s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(livox_ros_driver2)
+[68.462s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2' for CMake module files
+[68.463s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/livox_ros_driver2' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/livox_ros_driver2
+[68.465s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2' for CMake config files
+[68.466s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'cmake_prefix_path')
+[68.467s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.ps1'
+[68.468s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.dsv'
+[68.469s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.sh'
+[68.471s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib'
+[68.471s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'ld_library_path_lib')
+[68.472s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.ps1'
+[68.473s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.dsv'
+[68.473s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.sh'
+[68.474s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2/bin'
+[68.474s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib/pkgconfig/livox_ros_driver2.pc'
+[68.475s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib/python3.10/site-packages'
+[68.475s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2/bin'
+[68.476s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/package.ps1'
+[68.477s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv'
+[68.478s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/package.sh'
+[68.479s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/package.bash'
+[68.480s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/package.zsh'
+[68.481s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/colcon-core/packages/livox_ros_driver2)
+[68.821s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(livox_ros_driver2)
+[68.822s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2' for CMake module files
+[68.824s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2' for CMake config files
+[68.825s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'cmake_prefix_path')
+[68.826s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.ps1'
+[68.828s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.dsv'
+[68.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.sh'
+[68.830s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib'
+[68.830s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'ld_library_path_lib')
+[68.831s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.ps1'
+[68.832s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.dsv'
+[68.833s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.sh'
+[68.834s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2/bin'
+[68.834s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib/pkgconfig/livox_ros_driver2.pc'
+[68.834s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib/python3.10/site-packages'
+[68.834s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/livox_ros_driver2/bin'
+[68.835s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/package.ps1'
+[68.837s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv'
+[68.838s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/package.sh'
+[68.840s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/package.bash'
+[68.841s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/livox_ros_driver2/package.zsh'
+[68.842s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/livox_ros_driver2/share/colcon-core/packages/livox_ros_driver2)
+[68.843s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/fast_lio_ros2/src/fast-lio' with build type 'ament_cmake'
+[68.843s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/fast_lio_ros2/src/fast-lio'
+[68.844s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[68.844s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[68.883s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/fast_lio': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 PYTHONPATH=/workspaces/fast_lio_ros2/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/fast-lio -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/fast_lio
+[78.882s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/fast_lio' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 PYTHONPATH=/workspaces/fast_lio_ros2/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/fast-lio -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/fast_lio
+[78.887s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/fast_lio': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 PYTHONPATH=/workspaces/fast_lio_ros2/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/fast_lio -- -j8 -l8
+[230.718s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/fast_lio' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 PYTHONPATH=/workspaces/fast_lio_ros2/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/fast_lio -- -j8 -l8
+[230.975s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/fast_lio_ros2/build/fast_lio': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 PYTHONPATH=/workspaces/fast_lio_ros2/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/fast_lio
+[231.262s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fast_lio)
+[231.263s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio' for CMake module files
+[231.264s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/fast_lio_ros2/build/fast_lio' returned '0': AMENT_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/fast_lio_ros2/install/pcl_ros:/workspaces/fast_lio_ros2/install/livox_ros_driver2:/workspaces/fast_lio_ros2/install/pcl_conversions:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspaces/fast_lio_ros2/install/pcl_ros/lib:/workspaces/fast_lio_ros2/install/livox_ros_driver2/lib:/opt/ros/humble/install/opt/rviz_ogre_vendor/lib:/opt/ros/humble/install/lib:/usr/local/cuda/compat:/usr/local/cuda/lib64 PYTHONPATH=/workspaces/fast_lio_ros2/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --install /workspaces/fast_lio_ros2/build/fast_lio
+[231.265s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio' for CMake config files
+[231.266s] Level 1:colcon.colcon_core.shell:create_environment_hook('fast_lio', 'cmake_prefix_path')
+[231.267s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.ps1'
+[231.268s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.dsv'
+[231.268s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.sh'
+[231.269s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio/lib'
+[231.270s] Level 1:colcon.colcon_core.shell:create_environment_hook('fast_lio', 'ld_library_path_lib')
+[231.270s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.ps1'
+[231.271s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.dsv'
+[231.271s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.sh'
+[231.272s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio/bin'
+[231.272s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio/lib/pkgconfig/fast_lio.pc'
+[231.273s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio/lib/python3.10/site-packages'
+[231.273s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio/bin'
+[231.274s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/package.ps1'
+[231.275s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/package.dsv'
+[231.276s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/package.sh'
+[231.277s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/package.bash'
+[231.278s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/package.zsh'
+[231.278s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/fast_lio/share/colcon-core/packages/fast_lio)
+[231.525s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fast_lio)
+[231.526s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio' for CMake module files
+[231.527s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio' for CMake config files
+[231.528s] Level 1:colcon.colcon_core.shell:create_environment_hook('fast_lio', 'cmake_prefix_path')
+[231.528s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.ps1'
+[231.529s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.dsv'
+[231.530s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.sh'
+[231.531s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio/lib'
+[231.531s] Level 1:colcon.colcon_core.shell:create_environment_hook('fast_lio', 'ld_library_path_lib')
+[231.531s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.ps1'
+[231.532s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.dsv'
+[231.533s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.sh'
+[231.533s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio/bin'
+[231.533s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio/lib/pkgconfig/fast_lio.pc'
+[231.534s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio/lib/python3.10/site-packages'
+[231.534s] Level 1:colcon.colcon_core.environment:checking '/workspaces/fast_lio_ros2/install/fast_lio/bin'
+[231.535s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/package.ps1'
+[231.536s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/package.dsv'
+[231.537s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/package.sh'
+[231.538s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/package.bash'
+[231.539s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/fast_lio_ros2/install/fast_lio/share/fast_lio/package.zsh'
+[231.539s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/fast_lio_ros2/install/fast_lio/share/colcon-core/packages/fast_lio)
+[231.540s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[231.540s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[231.540s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[231.540s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[231.552s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[231.552s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[231.552s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[231.553s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[231.558s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[231.558s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[231.559s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/fast_lio_ros2/install/local_setup.ps1'
+[231.561s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/fast_lio_ros2/install/_local_setup_util_ps1.py'
+[231.564s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/fast_lio_ros2/install/setup.ps1'
+[231.566s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/fast_lio_ros2/install/local_setup.sh'
+[231.567s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/fast_lio_ros2/install/_local_setup_util_sh.py'
+[231.568s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/fast_lio_ros2/install/setup.sh'
+[231.570s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/fast_lio_ros2/install/local_setup.bash'
+[231.570s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/fast_lio_ros2/install/setup.bash'
+[231.572s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/fast_lio_ros2/install/local_setup.zsh'
+[231.573s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/fast_lio_ros2/install/setup.zsh'

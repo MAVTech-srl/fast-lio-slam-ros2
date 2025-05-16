@@ -1,0 +1,8 @@
+In file included from [01m[K/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions/test/test_pcl_conversions.cpp:5[m[K:
+[01m[K/workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions/include/pcl_conversions/pcl_conversions.h:44:10:[m[K [01;31m[Kfatal error: [m[Kmessage_filters/message_event.hpp: No such file or directory
+   44 | #include [01;31m[K<message_filters/message_event.hpp>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/pcl_conversions-test.dir/build.make:76: CMakeFiles/pcl_conversions-test.dir/test/test_pcl_conversions.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:156: CMakeFiles/pcl_conversions-test.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

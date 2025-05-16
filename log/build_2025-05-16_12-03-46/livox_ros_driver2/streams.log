@@ -1,0 +1,116 @@
+[0.044s] Invoking command in '/workspaces/fast_lio_ros2/build/livox_ros_driver2': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/livox_ros_driver2 -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/livox_ros_driver2
+[0.191s] -- livox_ros_driver2 version: 1.2.4
+[0.191s] -- Found ament_cmake_auto: 1.3.10 (/opt/ros/humble/install/share/ament_cmake_auto/cmake)
+[0.598s] [0mCMake Error: File /workspaces/fast_lio_ros2/src/livox_ros_driver2/package.xml does not exist.[0m
+[0.598s] [31mCMake Error at /opt/ros/humble/install/share/ament_cmake_core/cmake/core/stamp.cmake:24 (configure_file):
+[0.599s]   configure_file Problem configuring file
+[0.599s] Call Stack (most recent call first):
+[0.599s]   /opt/ros/humble/install/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:73 (stamp)
+[0.599s]   /opt/ros/humble/install/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[0.599s]   /opt/ros/humble/install/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:42 (ament_package_xml)
+[0.599s]   CMakeLists.txt:225 (ament_auto_find_build_dependencies)
+[0.599s] 
+[0.600s] [0m
+[0.612s] [33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):
+[0.612s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[0.612s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[0.612s]   set the policy and suppress this warning.
+[0.612s] 
+[0.612s] Call Stack (most recent call first):
+[0.612s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)
+[0.613s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+[0.613s]   CMakeLists.txt:226 (find_package)
+[0.613s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.613s] [0m
+[0.629s] [33mCMake Warning (dev) at /usr/local/share/pcl-1.14/Modules/FindFLANN.cmake:45 (find_package):
+[0.629s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[0.630s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[0.630s]   cmake_policy command to set the policy and suppress this warning.
+[0.630s] 
+[0.630s]   CMake variable FLANN_ROOT is set to:
+[0.630s] 
+[0.630s]     /usr
+[0.630s] 
+[0.630s]   For compatibility, find_package is ignoring the variable, but code in a
+[0.630s]   .cmake module might still use it.
+[0.631s] Call Stack (most recent call first):
+[0.631s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:258 (find_package)
+[0.631s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:303 (find_flann)
+[0.631s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+[0.631s]   CMakeLists.txt:226 (find_package)
+[0.631s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.631s] [0m
+[0.672s] -- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)
+[0.696s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.707s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.713s] -- Could NOT find Pcap (missing: PCAP_LIBRARIES PCAP_INCLUDE_DIRS) 
+[0.713s] [0m** WARNING ** io features related to pcap will be disabled[0m
+[1.338s] [33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):
+[1.339s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.339s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.339s]   set the policy and suppress this warning.
+[1.339s] 
+[1.339s] Call Stack (most recent call first):
+[1.339s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)
+[1.339s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+[1.339s]   CMakeLists.txt:226 (find_package)
+[1.340s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.340s] [0m
+[1.368s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.378s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.951s] -- Found Qhull version 8.0.2
+[2.542s] -- looking for PCL_COMMON
+[2.543s] -- looking for PCL_KDTREE
+[2.543s] -- looking for PCL_OCTREE
+[2.543s] -- looking for PCL_SEARCH
+[2.543s] -- looking for PCL_SAMPLE_CONSENSUS
+[2.543s] -- looking for PCL_FILTERS
+[2.543s] -- looking for PCL_2D
+[2.544s] -- looking for PCL_GEOMETRY
+[2.544s] -- looking for PCL_IO
+[2.545s] -- looking for PCL_FEATURES
+[2.546s] -- looking for PCL_ML
+[2.546s] -- looking for PCL_SEGMENTATION
+[2.547s] -- looking for PCL_VISUALIZATION
+[2.548s] -- looking for PCL_SURFACE
+[2.548s] -- looking for PCL_REGISTRATION
+[2.549s] -- looking for PCL_KEYPOINTS
+[2.550s] -- looking for PCL_TRACKING
+[2.550s] -- looking for PCL_RECOGNITION
+[2.551s] -- looking for PCL_STEREO
+[2.552s] -- looking for PCL_OUTOFCORE
+[2.552s] -- looking for PCL_GPU_CONTAINERS
+[2.553s] -- looking for PCL_GPU_UTILS
+[2.554s] -- looking for PCL_GPU_OCTREE
+[2.554s] -- looking for PCL_GPU_FEATURES
+[2.555s] -- looking for PCL_GPU_SEGMENTATION
+[2.555s] -- looking for PCL_PEOPLE
+[2.559s] -- Found std_msgs: 4.2.4 (/opt/ros/humble/install/share/std_msgs/cmake)
+[2.594s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_c/cmake)
+[2.600s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/install/share/rosidl_adapter/cmake)
+[2.613s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_cpp/cmake)
+[2.632s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.658s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.706s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/install/share/rosidl_default_generators/cmake)
+[2.732s] -- Checking for module 'apr-1'
+[2.738s] --   No package 'apr-1' found
+[3.128s] [0mCMake Error: File /workspaces/fast_lio_ros2/src/livox_ros_driver2/package.xml does not exist.[0m
+[3.128s] [31mCMake Error at /opt/ros/humble/install/share/ament_cmake_core/cmake/core/stamp.cmake:24 (configure_file):
+[3.128s]   configure_file Problem configuring file
+[3.128s] Call Stack (most recent call first):
+[3.128s]   /opt/ros/humble/install/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:73 (stamp)
+[3.128s]   /opt/ros/humble/install/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[3.128s]   /opt/ros/humble/install/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:226 (ament_package_xml)
+[3.128s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[3.129s] 
+[3.129s] [0m
+[3.129s] [31mCMake Error at /opt/ros/humble/install/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:229 (message):
+[3.129s]   Packages installing interfaces must include
+[3.129s]   '<member_of_group>rosidl_interface_packages</member_of_group>' in their
+[3.129s]   package.xml
+[3.129s] Call Stack (most recent call first):
+[3.129s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[3.129s] 
+[3.130s] [0m
+[3.130s] -- Configuring incomplete, errors occurred!
+[3.207s] Invoked command in '/workspaces/fast_lio_ros2/build/livox_ros_driver2' returned '1': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/livox_ros_driver2 -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/livox_ros_driver2

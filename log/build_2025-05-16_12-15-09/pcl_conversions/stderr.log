@@ -1,0 +1,55 @@
+[33mCMake Warning (dev) at CMakeLists.txt:14 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)
+  /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+  CMakeLists.txt:17 (find_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)
+  /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+  CMakeLists.txt:17 (find_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[33mCMake Warning:
+  Manually-specified variables were not used by the project:
+
+    HUMBLE_ROS
+    ROS_EDITION
+
+[0m
+Traceback (most recent call last):
+  File "/usr/local/bin/cmake", line 8, in <module>
+gmake[2]: *** [gtest/CMakeFiles/gtest.dir/build.make:76: gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o] Interrupt
+    sys.exit(cmake())
+  File "/usr/local/lib/python3.10/dist-packages/cmake/__init__.py", line 51, in cmake
+    raise SystemExit(_program('cmake', sys.argv[1:]))
+  File "/usr/local/lib/python3.10/dist-packages/cmake/__init__.py", line 47, in _program
+    return subprocess.call([os.path.join(CMAKE_BIN_DIR, name), *args], close_fds=False)
+  File "/usr/lib/python3.10/subprocess.py", line 347, in call
+    return p.wait(timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1209, in wait
+    return self._wait(timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1959, in _wait
+gmake[1]: *** [CMakeFiles/Makefile2:182: gtest/CMakeFiles/gtest.dir/all] Interrupt
+    (pid, sts) = self._try_wait(0)
+  File "/usr/lib/python3.10/subprocess.py", line 1917, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+KeyboardInterrupt
+gmake: *** [Makefile:146: all] Interrupt

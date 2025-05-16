@@ -1,0 +1,110 @@
+[0.040s] Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_conversions
+[0.272s] -- The C compiler identification is GNU 11.4.0
+[0.390s] -- The CXX compiler identification is GNU 11.4.0
+[0.416s] -- Detecting C compiler ABI info
+[0.527s] -- Detecting C compiler ABI info - done
+[0.559s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.560s] -- Detecting C compile features
+[0.561s] -- Detecting C compile features - done
+[0.572s] -- Detecting CXX compiler ABI info
+[0.702s] -- Detecting CXX compiler ABI info - done
+[0.726s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.726s] -- Detecting CXX compile features
+[0.727s] -- Detecting CXX compile features - done
+[0.732s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/install/share/ament_cmake/cmake)
+[0.995s] -- Found Python3: /usr/local/bin/python3 (found version "3.10.12") found components: Interpreter
+[1.164s] [33mCMake Warning (dev) at CMakeLists.txt:14 (find_package):
+[1.165s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.165s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.165s]   set the policy and suppress this warning.
+[1.165s] 
+[1.165s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.165s] [0m
+[1.177s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")
+[1.190s] -- Found message_filters: 4.3.5 (/opt/ros/humble/install/share/message_filters/cmake)
+[1.265s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_c/cmake)
+[1.272s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/install/share/rosidl_adapter/cmake)
+[1.287s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/install/share/rosidl_generator_cpp/cmake)
+[1.309s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.340s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.419s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/install/share/rmw_implementation_cmake/cmake)
+[1.424s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/install/share/rmw_fastrtps_cpp/cmake)
+[1.583s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")
+[1.635s] -- Found FastRTPS: /opt/ros/humble/install/include
+[1.706s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.720s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.835s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.837s] -- Found Threads: TRUE
+[1.958s] [33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):
+[1.958s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.958s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.958s]   set the policy and suppress this warning.
+[1.959s] 
+[1.959s] Call Stack (most recent call first):
+[1.959s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)
+[1.959s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+[1.959s]   CMakeLists.txt:17 (find_package)
+[1.959s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.959s] [0m
+[2.090s] -- Checking for module 'libusb-1.0'
+[2.111s] --   Found libusb-1.0, version 1.0.25
+[2.175s] -- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so
+[2.178s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.280s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.285s] -- Could NOT find Pcap (missing: PCAP_LIBRARIES PCAP_INCLUDE_DIRS) 
+[2.306s] -- Found ZLIB: /usr/lib/aarch64-linux-gnu/libz.so (found version "1.2.11")
+[2.335s] -- Found PNG: /usr/lib/aarch64-linux-gnu/libpng.so (found version "1.6.37")
+[4.424s] -- Found OpenMP_CXX: -fopenmp (found version "4.5")
+[4.424s] -- Found OpenMP: TRUE (found version "4.5") found components: CXX
+[4.426s] [33mCMake Warning (dev) at /usr/local/share/pcl-1.14/PCLConfig.cmake:126 (find_package):
+[4.427s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[4.427s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[4.427s]   set the policy and suppress this warning.
+[4.427s] 
+[4.427s] Call Stack (most recent call first):
+[4.427s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:299 (find_boost)
+[4.427s]   /usr/local/share/pcl-1.14/PCLConfig.cmake:569 (find_external_library)
+[4.427s]   CMakeLists.txt:17 (find_package)
+[4.427s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.428s] [0m
+[4.441s] -- Found PCL_COMMON: /usr/local/lib/libpcl_common.so
+[4.442s] -- Found PCL_OCTREE: /usr/local/lib/libpcl_octree.so
+[4.443s] -- Found PCL_IO: /usr/local/lib/libpcl_io.so
+[4.448s] -- Found pcl_msgs: 1.0.0 (/opt/ros/humble/install/share/pcl_msgs/cmake)
+[4.550s] -- Found ament_cmake_gtest: 1.3.10 (/opt/ros/humble/install/share/ament_cmake_gtest/cmake)
+[4.553s] -- Found gtest sources under '/opt/ros/humble/install/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[4.685s] -- Configuring done (4.5s)
+[4.740s] -- Generating done (0.1s)
+[4.741s] [33mCMake Warning:
+[4.741s]   Manually-specified variables were not used by the project:
+[4.741s] 
+[4.741s]     HUMBLE_ROS
+[4.741s]     ROS_EDITION
+[4.741s] 
+[4.741s] [0m
+[4.744s] -- Build files have been written to: /workspaces/fast_lio_ros2/build/pcl_conversions
+[4.829s] Invoked command in '/workspaces/fast_lio_ros2/build/pcl_conversions' returned '0': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_conversions
+[4.831s] Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/pcl_conversions -- -j8 -l8
+[5.012s] [ 16%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[5.019s] [ 33%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[6.223s] [ 50%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[6.253s] [ 50%] Built target gtest_main
+[8.987s] gmake[2]: *** [gtest/CMakeFiles/gtest.dir/build.make:76: gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o] Interrupt
+[8.988s] Traceback (most recent call last):
+[8.988s]   File "/usr/local/bin/cmake", line 8, in <module>
+[8.988s]     sys.exit(cmake())
+[8.988s] gmake[1]: *** [CMakeFiles/Makefile2:182: gtest/CMakeFiles/gtest.dir/all] Interrupt
+[8.989s]   File "/usr/local/lib/python3.10/dist-packages/cmake/__init__.py", line 51, in cmake
+[8.989s]     raise SystemExit(_program('cmake', sys.argv[1:]))
+[8.989s]   File "/usr/local/lib/python3.10/dist-packages/cmake/__init__.py", line 47, in _program
+[8.989s]     return subprocess.call([os.path.join(CMAKE_BIN_DIR, name), *args], close_fds=False)
+[8.989s]   File "/usr/lib/python3.10/subprocess.py", line 347, in call
+[8.989s] gmake: *** [Makefile:146: all] Interrupt
+[8.989s]     return p.wait(timeout=timeout)
+[8.989s]   File "/usr/lib/python3.10/subprocess.py", line 1209, in wait
+[8.989s]     return self._wait(timeout=timeout)
+[8.990s]   File "/usr/lib/python3.10/subprocess.py", line 1959, in _wait
+[8.990s]     (pid, sts) = self._try_wait(0)
+[8.990s]   File "/usr/lib/python3.10/subprocess.py", line 1917, in _try_wait
+[8.990s]     (pid, sts) = os.waitpid(self.pid, wait_flags)
+[8.990s] KeyboardInterrupt

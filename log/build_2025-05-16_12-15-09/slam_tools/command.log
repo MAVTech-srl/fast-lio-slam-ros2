@@ -1,0 +1,2 @@
+Invoking command in '/workspaces/fast_lio_ros2/build/slam_tools': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/slam_tools -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/slam_tools
+Invoked command in '/workspaces/fast_lio_ros2/build/slam_tools' returned '1': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/slam_tools -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/slam_tools
