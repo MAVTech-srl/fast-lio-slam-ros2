@@ -1,3 +1,0 @@
-Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_conversions
-Invoked command in '/workspaces/fast_lio_ros2/build/pcl_conversions' returned '0': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/pcl_perception/pcl_conversions -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/pcl_conversions
-Invoking command in '/workspaces/fast_lio_ros2/build/pcl_conversions': /usr/local/bin/cmake --build /workspaces/fast_lio_ros2/build/pcl_conversions -- -j8 -l8

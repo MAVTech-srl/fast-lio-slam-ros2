@@ -1,1 +1,0 @@
-Invoking command in '/workspaces/fast_lio_ros2/build/livox_ros_driver2': /usr/local/bin/cmake /workspaces/fast_lio_ros2/src/livox_ros_driver2 -DCMAKE_INSTALL_PREFIX=/workspaces/fast_lio_ros2/install/livox_ros_driver2
