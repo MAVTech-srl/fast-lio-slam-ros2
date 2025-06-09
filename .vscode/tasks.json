@@ -1,0 +1,29 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "colcon_debug",
+            "type": "shell",
+            "command": "source /opt/ros/humble/install/setup.bash && colcon build --cmake-args -DCMAKE_BUILD_TYPE=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && source install/local_setup.bash"
+        },
+        {
+            "type": "colcon",
+            "args": [
+                "build",
+                "--event-handlers",
+                "console_cohesion+",
+                "--base-paths",
+                "/workspaces/fast_lio_ros2",
+                "--cmake-args",
+                "-DCMAKE_BUILD_TYPE=Release"
+            ],
+            "problemMatcher": [
+                "$catkin-gcc"
+            ],
+            "group": "build",
+            "label": "colcon: build-release"
+        }
+    ]
+}

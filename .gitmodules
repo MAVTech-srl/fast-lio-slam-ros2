@@ -1,6 +1,3 @@
-[submodule "src/fast-lio"]
-	path = src/fast-lio
-	url = https://github.com/Ericsii/FAST_LIO.git
 [submodule "src/livox_ros_driver2"]
 	path = src/livox_ros_driver2
 	url = git@github.com:MAVTech-srl/livox_ros_driver2.git
@@ -11,3 +8,9 @@
 [submodule "src/slam_tools"]
 	path = src/slam_tools
 	url = git@github.com:MAVTech-srl/slam_tools.git
+[submodule "src/livox_avia_ros2_driver"]
+	path = src/livox_avia_ros2_driver
+	url = git@github.com:MAVTech-srl/livox_avia_ros2_driver.git
+[submodule "src/fast-lio"]
+	path = src/fast-lio
+	url = git@github.com:MAVTech-srl/FAST_LIO_ROS2.git

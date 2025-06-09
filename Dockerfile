@@ -20,6 +20,8 @@ RUN if id -u $USER_UID ; then userdel `id -un $USER_UID` ; fi
 RUN groupadd --gid $USER_GID $USERNAME \
     && useradd --uid $USER_UID --gid $USER_GID -m $USERNAME 
 
+RUN apt-get remove -y libpcl-*
+
 RUN apt-get install -y \
             git \
             python3-pip \
@@ -48,6 +50,13 @@ RUN wget https://github.com/PointCloudLibrary/pcl/archive/refs/tags/pcl-1.14.1.t
     && mkdir build && cd build \
     && cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_GPU=ON .. \
     && sudo make -j8 install
+
+RUN git clone https://github.com/shenxw0127/Livox-SDK-24.04.git ./Livox-SDK \
+    && cd Livox-SDK \
+    && git checkout 36207aaa9f1faa6eb9113138732490587fce6367 \
+    && cd build && cmake .. \
+    && make -j4 \
+    && make install
 
 
 # WORKDIR /home/${USERNAME}/ws
