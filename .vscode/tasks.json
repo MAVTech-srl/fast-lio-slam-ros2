@@ -6,24 +6,12 @@
         {
             "label": "colcon_debug",
             "type": "shell",
-            "command": "source /opt/ros/humble/install/setup.bash && colcon build --cmake-args -DCMAKE_BUILD_TYPE=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && source install/local_setup.bash"
+            "command": "source /opt/ros/humble/install/setup.bash && colcon build --event-handlers console_direct+ --cmake-args -DCMAKE_BUILD_TYPE=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && source install/local_setup.bash"
         },
         {
-            "type": "colcon",
-            "args": [
-                "build",
-                "--event-handlers",
-                "console_cohesion+",
-                "--base-paths",
-                "/workspaces/fast_lio_ros2",
-                "--cmake-args",
-                "-DCMAKE_BUILD_TYPE=Release"
-            ],
-            "problemMatcher": [
-                "$catkin-gcc"
-            ],
-            "group": "build",
-            "label": "colcon: build-release"
+            "label": "colcon_release",
+            "type": "shell",
+            "command": "source /opt/ros/humble/install/setup.bash && colcon build --event-handlers console_direct+ --cmake-args -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && source install/local_setup.bash"
         }
     ]
 }

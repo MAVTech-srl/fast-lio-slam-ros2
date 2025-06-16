@@ -58,52 +58,22 @@ RUN git clone https://github.com/shenxw0127/Livox-SDK-24.04.git ./Livox-SDK \
     && make -j4 \
     && make install
 
+RUN apt-get update \
+    && apt-get install -y libpdal-dev geographiclib-tools sqlite3
 
-# WORKDIR /home/${USERNAME}/ws
-# RUN rm -rf /var/lib/apt/lists/* \
-# 	&& apt-get update
-# # Install pcl_ros package
-# RUN mkdir -p src
-# ENV ROS_PACKAGE_PATH=/opt/ros/humble
-# RUN rosinstall_generator --upstream-development --format repos --debug --verbose --deps --rosdistro humble perception_pcl \
-# 	--exclude \
-# 	RPP \
-# 	> ros2.pcl.repos
-
-# RUN cat ros2.pcl.repos
-# RUN vcs import --debug src < ros2.pcl.repos
-
-# # Install Livox ROS2 driver
-# RUN git clone https://github.com/Livox-SDK/livox_ros_driver2.git src/livox_ros_driver2
-
-# COPY ./MID360_config.json /home/${USERNAME}/ws/src/livox_ros_driver2/config/MID360_config.json
-# COPY ./msg_MID360_launch.py /home/${USERNAME}/ws/src/livox_ros_driver2/launch_ROS2/msg_MID360_launch.py
-
-# RUN source /opt/ros/humble/install/setup.bash && cd src/livox_ros_driver2 && ./build.sh humble
-# # RUN . install/setup.sh && . install/local_setup.sh
-
-# # Install FAST LIO
-# ENV SKIP_KEYS="libopencv-dev libopencv-contrib-dev libopencv-imgproc-dev python-opencv python3-opencv opencv opencv-contrib pcl libpcl libpcl-all libpcl-all-dev libg2o \
-# 	libopencv-viz-dev cv_bridge cv-bridge realsense2_camera velodyne libpointmatcher \
-# 	pcl_ros pcl_conversions rtabmap_ros rtabmap gtsam libnabo gazebo_ros_pkgs grid_map grid_map_ros \
-# 	libpcl-apps libpcl-common libpcl-features libpcl-filters libpcl-io libpcl-kdtree libpcl-keypoints libpcl-ml libpcl-octree \
-# 	libpcl-outofcore libpcl-people libpcl-recognition libpcl-registration libpcl-sample-consensus libpcl-search libpcl-segmentation \
-# 	libpcl-stereo libpcl-surface libpcl-tracking libpcl-visualization"
-# RUN apt-get update
-# RUN git clone https://github.com/Ericsii/FAST_LIO.git src/fast-lio --recursive \
-#     && source /opt/ros/humble/install/setup.bash \
-#     && rosdep update && rosdep install --from-paths src --ignore-src -y --skip-keys "${SKIP_KEYS}"\
-#     && source install/setup.bash && source install/local_setup.bash \
-#     && export PCL_ROOT=/usr/local \
-#     && colcon build --symlink-install --packages-skip livox_ros_driver2 --cmake-args -DPCL_ROOT=/usr/local
+RUN wget https://download.osgeo.org/proj/proj-9.6.2.tar.gz -O proj.tar.gz \
+    && mkdir proj_source \
+    && tar -xvf proj.tar.gz -C proj_source --strip-components=1 \
+    && rm proj.tar.gz \
+    && cd proj_source \
+    && mkdir build && cd build \
+    && cmake -DCMAKE_BUILD_TYPE=Release .. \
+    && sudo make -j8 install
 
 ENV SHELL="/bin/bash"
-# ENV QT_DEBUG_PLUGIN=ON
 
 # [Optional] Set the default user. Omit if you want to keep the default as root.
 USER $USERNAME
 COPY ./ros_entrypoint.sh /
-# COPY ./slam.launch.py /home/${USERNAME}/ws
-# RUN chmod +x /ros_entrypoint.sh && . /ros_entrypoint.sh
 ENTRYPOINT [ "/bin/bash", "/ros_entrypoint.sh" ]
 CMD ["bash"]

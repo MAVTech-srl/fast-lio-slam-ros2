@@ -14,3 +14,10 @@
 [submodule "src/fast-lio"]
 	path = src/fast-lio
 	url = git@github.com:MAVTech-srl/FAST_LIO_ROS2.git
+[submodule "src/Micro-XRCE-DDS-Agent"]
+	path = src/Micro-XRCE-DDS-Agent
+	url = https://github.com/eProsima/Micro-XRCE-DDS-Agent.git
+[submodule "src/px4_msgs"]
+	path = src/px4_msgs
+	url = https://github.com/PX4/px4_msgs.git
+	branch = release/1.14
