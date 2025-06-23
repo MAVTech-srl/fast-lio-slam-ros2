@@ -21,3 +21,19 @@
 	path = src/px4_msgs
 	url = https://github.com/PX4/px4_msgs.git
 	branch = release/1.14
+[submodule "src/geographic_info"]
+	path = src/geographic_info
+	url = https://github.com/ros-geographic-info/geographic_info.git
+	branch = ros2
+[submodule "src/diagnostics"]
+	path = src/diagnostics
+	url = https://github.com/ros/diagnostics.git
+	branch = ros2-humble
+[submodule "src/mavlink"]
+	path = src/mavlink
+	url = https://github.com/ros2-gbp/mavlink-gbp-release.git
+	branch = release/humble/mavlink
+[submodule "src/mavros"]
+	path = src/mavros
+	url = https://github.com/mavlink/mavros.git
+	branch = ros2

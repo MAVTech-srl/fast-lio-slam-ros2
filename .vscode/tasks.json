@@ -12,6 +12,12 @@
             "label": "colcon_release",
             "type": "shell",
             "command": "source /opt/ros/humble/install/setup.bash && colcon build --event-handlers console_direct+ --cmake-args -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && source install/local_setup.bash"
+        },
+        {
+            "label": "ROS2 node pre-debug",
+            "detail": "Run this task BEFORE launching a debug session with 'Launch single ROS2 node'",
+            "type": "shell",
+            "command": "bash ${workspaceFolder}/.vscode/ROS2_node_pre_debug.sh"
         }
     ]
 }

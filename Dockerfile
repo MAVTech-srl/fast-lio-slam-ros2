@@ -70,6 +70,12 @@ RUN wget https://download.osgeo.org/proj/proj-9.6.2.tar.gz -O proj.tar.gz \
     && cmake -DCMAKE_BUILD_TYPE=Release .. \
     && sudo make -j8 install
 
+RUN apt-get install -y gdbserver libgeographic-dev libeigen-stl-containers-dev
+RUN pip install future lxml
+
+RUN wget https://raw.githubusercontent.com/mavlink/mavros/ros2/mavros/scripts/install_geographiclib_datasets.sh \
+    && bash install_geographiclib_datasets.sh
+
 ENV SHELL="/bin/bash"
 
 # [Optional] Set the default user. Omit if you want to keep the default as root.

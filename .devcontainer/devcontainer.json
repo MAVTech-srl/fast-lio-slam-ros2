@@ -29,7 +29,7 @@
     ],
     "mounts": [
        "source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind,consistency=cached",
-       "source=/dev/dri,target=/dev/dri,type=bind,consistency=cached"
+       "source=/dev,target=/dev,type=bind,consistency=cached"
     ],
 
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.

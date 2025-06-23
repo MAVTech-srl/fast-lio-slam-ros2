@@ -40,6 +40,15 @@
             "request": "launch",
             "target": "/workspaces/fast_lio_ros2/src/slam_tools/launch/slam_avia.launch.py",
             "preLaunchTask": "colcon_debug"
+        },
+        {
+            "name": "Launch single ROS2 node",
+            "request": "launch",
+            "type": "cppdbg",
+            "miDebuggerServerAddress": "localhost:3000",
+            "cwd": "/",
+            "program": "${workspaceFolder}/install/slam_tools/lib/slam_tools/pointcloud2las",
+            // "preLaunchTask": "ROS2 node pre-debug"
         }
 
     ]
