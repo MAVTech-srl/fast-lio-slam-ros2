@@ -25,11 +25,14 @@
         "--privileged",
         "--runtime=nvidia",
         "--cap-add=SYS_PTRACE",
-        "--security-opt", "seccomp=unconfined"
+        "--security-opt", "seccomp=unconfined",
+        "--gpus=all",
+        "--group-add=video" // NOTE: this flag is needed otherwise rviz2 throws "NvRmMemInitNvmap failed with Permission denied" error!
     ],
     "mounts": [
        "source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind,consistency=cached",
-       "source=/dev,target=/dev,type=bind,consistency=cached"
+       "source=/dev,target=/dev,type=bind,consistency=cached",
+    //    "source=/dev/dri,target=/dev/dri,type=bind,consistency=cached"
     ],
 
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
