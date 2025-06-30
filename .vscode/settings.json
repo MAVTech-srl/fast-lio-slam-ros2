@@ -7,7 +7,7 @@
         "/opt/ros/humble/install/local/lib/python3.10/dist-packages",
         "/opt/ros/humble/install/lib/python3.10/site-packages"
     ],
-    "cmake.sourceDirectory": "/workspaces/fast_lio_ros2/src/slam_tools",
+    "cmake.sourceDirectory": "/workspaces/fast-lio-slam-ros2/src/fast-lio",
     "files.associations": {
         "cctype": "cpp",
         "clocale": "cpp",
