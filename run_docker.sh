@@ -23,6 +23,7 @@ DOCKER_ARGS+=("-v /usr/share/vpi3:/usr/share/vpi3")
 DOCKER_ARGS+=("-v /dev/input:/dev/input")  
 DOCKER_ARGS+=("--mount source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind,consistency=cached")
 DOCKER_ARGS+=("--mount source=/dev/dri,target=/dev/dri,type=bind,consistency=cached")  
+DOCKER_ARGS+=("-v /home/jetson/Documents/slam_ros2/fast_lio_slam/avia_config.json:/workspaces/fast-lio-slam-ros2/src/livox_avia_ros2_driver/livox_ros2_driver/config/avia_config.json")
     
 docker run -it --rm \
     --privileged \
