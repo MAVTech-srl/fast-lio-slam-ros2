@@ -47,7 +47,8 @@
             "type": "cppdbg",
             "miDebuggerServerAddress": "localhost:3000",
             "cwd": "/",
-            "program": "${workspaceFolder}/install/slam_tools/lib/slam_tools/pointcloud2las",
+            "program": "${workspaceFolder}/install/slam_tools/lib/slam_tools/pointcloud2pcd",
+            // "args": ["-p", "pcd_output_path:=pointcloud_$(date +"%Y_%m_%d-%H_%M_%S").pcd"]
             // "preLaunchTask": "ROS2 node pre-debug"
         }
 
