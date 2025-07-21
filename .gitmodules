@@ -5,9 +5,6 @@
 	path = src/perception_pcl
 	url = https://github.com/ros-perception/perception_pcl.git
 	branch = humble
-[submodule "src/slam_tools"]
-	path = src/slam_tools
-	url = git@github.com:MAVTech-srl/slam_tools.git
 [submodule "src/livox_avia_ros2_driver"]
 	path = src/livox_avia_ros2_driver
 	url = git@github.com:MAVTech-srl/livox_avia_ros2_driver.git
@@ -30,3 +27,6 @@
 	path = src/mavros
 	url = https://github.com/mavlink/mavros.git
 	branch = ros2
+[submodule "src/slam_tools"]
+	path = src/slam_tools
+	url = git@github.com:MAVTech-srl/slam_tools.git
