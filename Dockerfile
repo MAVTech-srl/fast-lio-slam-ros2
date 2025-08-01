@@ -71,7 +71,9 @@ RUN wget https://download.osgeo.org/proj/proj-9.6.2.tar.gz -O proj.tar.gz \
     && sudo make -j8 install
 
 RUN apt-get install -y gdbserver libgeographic-dev libeigen-stl-containers-dev
-RUN pip install future lxml
+# The old mirror is under maintainance
+RUN pip config set global.index-url https://pypi.jetson-ai-lab.io/
+RUN pip install -i https://pypi.jetson-ai-lab.io/jp6/cu126 future lxml
 
 RUN wget https://raw.githubusercontent.com/mavlink/mavros/ros2/mavros/scripts/install_geographiclib_datasets.sh \
     && bash install_geographiclib_datasets.sh
