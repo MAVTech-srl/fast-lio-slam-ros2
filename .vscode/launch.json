@@ -46,10 +46,27 @@
             "request": "launch",
             "type": "cppdbg",
             "miDebuggerServerAddress": "localhost:3000",
-            "cwd": "/",
-            "program": "${workspaceFolder}/install/slam_tools/lib/slam_tools/pointcloud2pcd",
-            // "args": ["-p", "pcd_output_path:=pointcloud_$(date +"%Y_%m_%d-%H_%M_%S").pcd"]
+            "cwd": "/home/rosdev/",
+            // "program": "${workspaceFolder}/install/slam_tools/lib/slam_tools/pointcloud2pcd",
+            "program": "${workspaceFolder}/install/fast_lio/lib/fast_lio/fastlio_mapping",
             // "preLaunchTask": "ROS2 node pre-debug"
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+                {
+                    "description": "Set Disassembly Flavor to Intel",
+                    "text": "-gdb-set disassembly-flavor intel",
+                    "ignoreFailures": true
+                }
+            ],
+            "postRemoteConnectCommands": [
+                {
+                    "text": "source /etc/gdb/gdbinit"
+                }
+            ],
         }
 
     ]

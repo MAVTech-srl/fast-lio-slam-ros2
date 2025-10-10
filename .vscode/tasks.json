@@ -17,6 +17,9 @@
             "label": "ROS2 node pre-debug",
             "detail": "Run this task BEFORE launching a debug session with 'Launch single ROS2 node'",
             "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
             "command": "bash ${workspaceFolder}/.vscode/ROS2_node_pre_debug.sh"
         }
     ]

@@ -78,6 +78,14 @@ RUN pip install -i https://pypi.jetson-ai-lab.io/jp6/cu126 future lxml
 RUN wget https://raw.githubusercontent.com/mavlink/mavros/ros2/mavros/scripts/install_geographiclib_datasets.sh \
     && bash install_geographiclib_datasets.sh
 
+# Add Eigen pretty printer to display effectively eigen matrices
+RUN git clone https://github.com/dmillard/eigengdb \
+    && cd eigengdb \
+    && python setup.py install \
+    && python bin/eigengdb_register_printers
+
+COPY .vscode/.gdbinit /etc/gdb/gdbinit
+
 ENV SHELL="/bin/bash"
 
 # [Optional] Set the default user. Omit if you want to keep the default as root.
