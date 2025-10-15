@@ -20,14 +20,13 @@
 	path = src/diagnostics
 	url = https://github.com/ros/diagnostics.git
 	branch = ros2-humble
-[submodule "src/mavlink"]
-	path = src/mavlink
-	url = https://github.com/ros2-gbp/mavlink-gbp-release.git
-	branch = release/humble/mavlink
-[submodule "src/mavros"]
-	path = src/mavros
-	url = https://github.com/mavlink/mavros.git
-	branch = ros2
 [submodule "src/slam_tools"]
 	path = src/slam_tools
 	url = git@github.com:MAVTech-srl/slam_tools.git
+[submodule "src/mavros"]
+	path = src/mavros
+	url = https://github.com/MAVTech-srl/mavros.git
+[submodule "src/mavlink"]
+	path = src/mavlink
+	url = https://github.com/ros2-gbp/mavlink-gbp-release.git
+	branch = release/jazzy/mavlink
