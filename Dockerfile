@@ -86,6 +86,8 @@ RUN git clone https://github.com/dmillard/eigengdb \
 
 COPY .vscode/.gdbinit /etc/gdb/gdbinit
 
+RUN apt-get update && apt-get install -y valgrind
+
 ENV SHELL="/bin/bash"
 
 # [Optional] Set the default user. Omit if you want to keep the default as root.

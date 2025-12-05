@@ -14,13 +14,36 @@
             "command": "source /opt/ros/humble/install/setup.bash && colcon build --event-handlers console_direct+ --cmake-args -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && source install/local_setup.bash"
         },
         {
-            "label": "ROS2 node pre-debug",
-            "detail": "Run this task BEFORE launching a debug session with 'Launch single ROS2 node'",
+            "label": "colcon_fast-lio_release",
+            "type": "shell",
+            "command": "source /opt/ros/humble/install/setup.bash && colcon build --packages-select fast_lio  --event-handlers console_direct+ --cmake-args -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && source install/local_setup.bash"
+        },
+        {
+            "label": "ROS2 node pre-debug MID360",
+            "detail": "Run this task BEFORE launching a debug session with 'Launch single ROS2 node' for Livox MID360",
             "type": "shell",
             "options": {
                 "cwd": "${workspaceFolder}"
             },
-            "command": "bash ${workspaceFolder}/.vscode/ROS2_node_pre_debug.sh"
+            "command": "bash ${workspaceFolder}/.vscode/ROS2_node_pre_debug_mid360.sh"
+        },
+        {
+            "label": "ROS2 node pre-debug AVIA",
+            "detail": "Run this task BEFORE launching a debug session with 'Launch single ROS2 node' for Livox AVIA",
+            "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "command": "bash ${workspaceFolder}/.vscode/ROS2_node_pre_debug_avia.sh"
+        },
+        {
+            "label": "ROS2 node valgrind AVIA",
+            "detail": "Run this task BEFORE launching a debug session with 'Launch single ROS2 node' for Livox AVIA",
+            "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "command": "bash ${workspaceFolder}/.vscode/ROS2_node_valgrind_avia.sh"
         }
     ]
 }
