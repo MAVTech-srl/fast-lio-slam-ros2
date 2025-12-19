@@ -6,16 +6,19 @@
         {
             "label": "colcon_debug",
             "type": "shell",
+            "detail": "Builds the whole workspace in DEBUG",
             "command": "source /opt/ros/humble/install/setup.bash && colcon build --event-handlers console_direct+ --cmake-args -DCMAKE_BUILD_TYPE=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && source install/local_setup.bash"
         },
         {
             "label": "colcon_release",
             "type": "shell",
+            "detail": "Builds the whole workspace in RELEASE",
             "command": "source /opt/ros/humble/install/setup.bash && colcon build --event-handlers console_direct+ --cmake-args -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && source install/local_setup.bash"
         },
         {
             "label": "colcon_fast-lio_release",
             "type": "shell",
+            "detail": "Only builds fast-lio package in RELEASE",
             "command": "source /opt/ros/humble/install/setup.bash && colcon build --packages-select fast_lio  --event-handlers console_direct+ --cmake-args -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && source install/local_setup.bash"
         },
         {
