@@ -5,6 +5,42 @@ FROM $BASE_IMAGE AS slam
 ENV DEBIAN_FRONTEND=noninteractive
 ENV DISPLAY=:1
 
+# --- Fix ROS2 apt key (EXPKEYSIG F42ED6FBAB17C654) ---
+# Install fresh ROS keyring (non-interactive gpg inside docker build)
+# --- Fix ROS2 apt key (EXPKEYSIG F42ED6FBAB17C654) ---
+RUN set -eux; \
+    # 1) Disable any existing ROS apt sources (they break apt-get update due to expired key)
+    if [ -d /etc/apt/sources.list.d ]; then \
+      for f in /etc/apt/sources.list.d/*.list; do \
+        [ -e "$f" ] || continue; \
+        if grep -q "packages\.ros\.org" "$f"; then \
+          mv "$f" "/tmp/$(basename "$f").disabled"; \
+        fi; \
+      done; \
+    fi; \
+    \
+    # 2) Now apt can update from Ubuntu repos
+    apt-get update; \
+    apt-get install -y --no-install-recommends ca-certificates curl gnupg; \
+    \
+    # 3) Install fresh ROS keyring (non-interactive)
+    mkdir -p /usr/share/keyrings; \
+    export GNUPGHOME=/tmp/gnupg; \
+    mkdir -p "$GNUPGHOME"; chmod 700 "$GNUPGHOME"; \
+    curl -fsSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key \
+      | gpg --batch --yes --no-tty --dearmor -o /usr/share/keyrings/ros-archive-keyring.gpg; \
+    rm -rf "$GNUPGHOME"; \
+    \
+    # 4) Re-add ROS2 repo using signed-by (Jammy)
+    echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" \
+      > /etc/apt/sources.list.d/ros2.list; \
+    \
+    # 5) Update with the fixed key
+    apt-get update; \
+    rm -rf /var/lib/apt/lists/*
+
+
+
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \	
     wget
@@ -73,7 +109,11 @@ RUN wget https://download.osgeo.org/proj/proj-9.6.2.tar.gz -O proj.tar.gz \
 RUN apt-get install -y gdbserver libgeographic-dev libeigen-stl-containers-dev
 # The old mirror is under maintainance
 RUN pip config set global.index-url https://pypi.jetson-ai-lab.io/
-RUN pip install -i https://pypi.jetson-ai-lab.io/jp6/cu126 future lxml
+RUN pip install --no-cache-dir \
+    --index-url https://pypi.org/simple \
+    --extra-index-url https://pypi.jetson-ai-lab.io/jp6/cu126 \
+    future lxml
+
 
 RUN wget https://raw.githubusercontent.com/mavlink/mavros/ros2/mavros/scripts/install_geographiclib_datasets.sh \
     && bash install_geographiclib_datasets.sh
