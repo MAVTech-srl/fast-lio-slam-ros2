@@ -123,6 +123,7 @@ RUN git clone https://github.com/dmillard/eigengdb \
     && cd eigengdb \
     && python setup.py install \
     && python bin/eigengdb_register_printers
+    
 
 COPY .vscode/.gdbinit /etc/gdb/gdbinit
 
